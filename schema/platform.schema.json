@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "platform.schema.json",
+  "title": "Platform",
+  "description": "A robotic surgical system, instrument/accessory system, digital/AI/software system, or a named robotic-assisted procedure.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "platformType", "name", "usedIn", "regulatoryStatus", "curation"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(sys|instr|dig|proc)-[a-z0-9-]+$",
+      "description": "Prefix encodes platformType: sys-=robotic system, instr-=instrument, dig-=digital, proc-=procedure."
+    },
+    "type": { "const": "platform" },
+    "platformType": { "enum": ["system", "instrument", "digital", "procedure"] },
+    "subtype": {
+      "type": "string",
+      "description": "Platform class, e.g. 'Multiport robotic system', 'Single-port robotic system', 'Robotic bronchoscopy platform', 'Stapling/instrument system', 'Surgical data & analytics platform'."
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "company": {
+      "type": "string",
+      "pattern": "^co-[a-z0-9-]+$",
+      "description": "Reference to a company id. Optional (e.g. generic procedures have no single maker)."
+    },
+    "usedIn": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^area-[a-z0-9-]+$" },
+      "description": "References to applicationArea ids this platform is used in."
+    },
+    "regulatoryStatus": { "enum": ["approved", "investigational", "discontinued"] },
+    "regulatoryDetail": {
+      "type": "string",
+      "description": "Free-text specifics, e.g. 'FDA 510(k) cleared 2021; CE mark 2020'."
+    },
+    "mechanism": { "type": "string" },
+    "description": { "type": "string" },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "url"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri" }
+        }
+      },
+      "description": "External info links shown in the detail panel. For platforms: the product page on the maker's site (preferred), else a reputable news/journal/third-party clinical source. Each item is {label, url}."
+    },
+    "timeline": { "$ref": "#/definitions/timeline" },
+    "pulse": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Newsworthiness / attention score, 0-10 (10 = most recent coverage). Maintained by the update routine; drives label font size in the graph. Omit if unscored."
+    },
+    "curation": { "$ref": "#/definitions/curation" }
+  },
+  "definitions": {
+    "curation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "lastUpdated"],
+      "properties": {
+        "status": { "enum": ["draft", "curated"] },
+        "lastUpdated": { "type": "string", "format": "date" },
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "event", "dateBasis", "precision"],
+      "properties": {
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "ISO date used for timeline placement. If precision is year or month, use the first day of the placeholder period."
+        },
+        "event": { "type": "string", "minLength": 1 },
+        "dateBasis": {
+          "enum": ["fda-clearance", "fda-approval", "ce-mark", "other-regulatory-approval", "availability-announcement", "trial-start"]
+        },
+        "precision": { "enum": ["day", "month", "year"] },
+        "source": { "type": "string", "format": "uri" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

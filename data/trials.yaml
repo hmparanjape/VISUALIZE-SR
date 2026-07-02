@@ -1,0 +1,784 @@
+# Clinical studies — evaluate platforms in application areas.
+# Schema: schema/trial.schema.json   |   See schema/DATA_DICTIONARY.md
+# id prefix: trial-
+# Every `platforms` and `applicationAreas` id must resolve (build:data enforces this).
+# NOTE: nctId is included only where verified. Where omitted, `references` carries
+# a ClinicalTrials.gov search link; the refresh routine should fill verified NCT ids.
+
+# ============================ INTUITIVE SURGICAL ===========================
+- id: trial-precise-ion
+  type: trial
+  name: "PRECIsE (Prospective Clinical Utility Study of the Ion Endoluminal System)"
+  nctId: "NCT03893539"
+  phase: "Prospective, multicenter clinical study"
+  status: completed
+  applicationAreas: [area-bronchoscopy-pulmonology]
+  platforms: [sys-ion]
+  enrollment: 60
+  year: 2021
+  primaryEndpoint: "Procedural safety and ability to biopsy peripheral pulmonary nodules (biopsy completion and localization accuracy) using the Ion Endoluminal System."
+  outcomeSummary: "Across 60 subjects and 67 nodules at 6 hospitals, Ion achieved 97% biopsy completion at the nodule level with catheter placement within a median 7.0mm of target and zero serious adverse events (no reported pneumothorax or airway bleeding)."
+  resultStatus: positive
+  references: ["https://clinicaltrials.gov/study/NCT03893539", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8520632/"]
+  links:
+    - label: "BMC Pulmonary Medicine — initial multicenter experience"
+      url: "https://link.springer.com/article/10.1186/s12890-021-01693-2"
+  timeline:
+    date: "2019-03-01"
+    precision: month
+    dateBasis: trial-start
+    event: "Study start of the PRECIsE prospective, multicenter Ion Endoluminal System clinical utility study"
+    source: "https://clinicaltrials.gov/study/NCT03893539"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://clinicaltrials.gov/study/NCT03893539", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8520632/", "https://link.springer.com/article/10.1186/s12890-021-01693-2"] }
+
+- id: trial-ion-eu-registry
+  type: trial
+  name: "European Real-World Registry for Use of the Ion Endoluminal System"
+  nctId: "NCT06923774"
+  phase: "Registry"
+  status: recruiting
+  applicationAreas: [area-bronchoscopy-pulmonology]
+  platforms: [sys-ion]
+  primaryEndpoint: "Real-world diagnostic yield and procedural outcomes of the Ion Endoluminal System for pulmonary nodule biopsy and localization in European clinical practice."
+  outcomeSummary: "Ongoing European multicenter, prospective, single-arm observational registry gathering real-world effectiveness data for Ion; results not yet available."
+  resultStatus: ongoing
+  references: ["https://clinicaltrials.gov/study/NCT06923774"]
+  timeline:
+    date: "2025-07-01"
+    precision: month
+    dateBasis: trial-start
+    event: "Study start of the European Real-World Registry for the Ion Endoluminal System"
+    source: "https://clinicaltrials.gov/study/NCT06923774"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://clinicaltrials.gov/study/NCT06923774"] }
+
+- id: trial-da-vinci-5-force-feedback-utility
+  type: trial
+  name: "Utility of Force Feedback Instruments in Robotic Procedures Using da Vinci 5"
+  nctId: "NCT06879912"
+  phase: "Post-market observational study"
+  status: recruiting
+  applicationAreas: [area-general-surgery, area-urology, area-gynecology]
+  platforms: [sys-da-vinci-5]
+  enrollment: 200
+  primaryEndpoint: "Clinical utility and surgeon-reported impact of da Vinci 5's Force Feedback instruments during robotic-assisted procedures."
+  outcomeSummary: "Ongoing prospective post-market study evaluating how da Vinci 5's force-feedback instruments are used and perceived by surgeons across robotic procedures; complements earlier pre-clinical findings that force feedback reduced peak tissue force by 36-55% depending on task."
+  resultStatus: ongoing
+  references: ["https://clinicaltrials.gov/study/NCT06879912", "https://www.centerwatch.com/clinical-trials/listings/NCT06879912/a-study-to-understand-the-utility-of-the-force-feedback-instruments-in-robotic-procedures-using-da-vinci-5-robot"]
+  links:
+    - label: "MedTech Dive — da Vinci 5 force feedback coverage"
+      url: "https://www.medtechdive.com/news/Intuitive-Surgical-da-Vinci-new-software-features-force-feedback/760069/"
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://clinicaltrials.gov/study/NCT06879912", "https://www.centerwatch.com/clinical-trials/listings/NCT06879912/a-study-to-understand-the-utility-of-the-force-feedback-instruments-in-robotic-procedures-using-da-vinci-5-robot", "https://www.koreabiomed.com/news/articleView.html?idxno=27529"] }
+
+- id: trial-da-vinci-sp-tors-oneyear
+  type: trial
+  name: "One-Year Outcomes for da Vinci Single Port Robot in Transoral Robotic Surgery"
+  phase: "Prospective, single-center cohort study"
+  status: completed
+  applicationAreas: [area-ent-transoral]
+  platforms: [sys-da-vinci-sp]
+  enrollment: 78
+  year: 2020
+  primaryEndpoint: "Perioperative safety, feasibility, and one-year outcomes (bleed rate, margin status, functional swallowing outcomes) of da Vinci SP for transoral robotic surgery compared to prior da Vinci Si TORS cohort."
+  outcomeSummary: "In 78 patients undergoing SP TORS, bleed rate was 5.1%, conversion rate 0%, positive-margin rate 3% in oropharyngeal cancer cases, and 96% were eating by mouth without a feeding tube at 30 days, with no significant differences in operative time versus the prior Si cohort."
+  resultStatus: positive
+  references: ["https://onlinelibrary.wiley.com/doi/full/10.1002/hed.26143", "PMID:32701205"]
+  timeline:
+    date: "2020-01-01"
+    precision: year
+    dateBasis: trial-start
+    event: "Publication year of Van Abel et al. one-year outcomes cohort for da Vinci SP TORS (Head & Neck)"
+    notes: "Publication/readout year used as a proxy; exact patient-enrollment start date not verified from available sources."
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://onlinelibrary.wiley.com/doi/full/10.1002/hed.26143"], notes: "NCT id not verified for this specific cohort study; omitted per sourcing rules." }
+
+- id: trial-da-vinci-5-vs-xi-prostatectomy
+  type: trial
+  name: "Perioperative Outcomes Comparing da Vinci 5 with da Vinci Xi in Robot-Assisted Radical Prostatectomy"
+  phase: "Retrospective single-center cohort study"
+  status: completed
+  applicationAreas: [area-urology]
+  platforms: [sys-da-vinci-5, sys-da-vinci-xi]
+  enrollment: 204
+  year: 2025
+  primaryEndpoint: "Comparison of intraoperative performance metrics (operative time, estimated blood loss, intraoperative complications) between da Vinci 5 and da Vinci Xi in robot-assisted radical prostatectomy."
+  outcomeSummary: "In a single-center cohort of 103 da Vinci 5 vs. 101 da Vinci Xi radical prostatectomy cases performed in the same period, da Vinci 5 cases showed favorable perioperative outcomes and shorter operative time, supporting feasibility of the platform transition."
+  resultStatus: positive
+  references: ["https://www.nature.com/articles/s41391-025-01025-z"]
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.nature.com/articles/s41391-025-01025-z", "https://www.sciencedirect.com/science/article/pii/S2666168324006396"], notes: "Observational single-center comparison, not a registered/randomized trial; no NCT id available." }
+
+- id: trial-da-vinci-5-force-feedback-thoracic
+  type: trial
+  name: "Force in Robotic Thoracic Surgery: One-Year Analysis of da Vinci 5 Force Feedback"
+  phase: "Prospective observational study"
+  status: completed
+  applicationAreas: [area-thoracic-surgery]
+  platforms: [sys-da-vinci-5]
+  year: 2025
+  primaryEndpoint: "Quantification of intraoperative tissue forces recorded via da Vinci 5 Force Feedback instrumentation during robotic thoracic surgery over one year of clinical use."
+  outcomeSummary: "One-year single-center analysis of da Vinci 5 force-feedback data in thoracic surgery cases, characterizing applied tissue forces across procedure types and surgeon experience levels to inform safe-use thresholds."
+  resultStatus: positive
+  references: ["https://link.springer.com/article/10.1007/s11701-025-02781-9", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12464090/"]
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://link.springer.com/article/10.1007/s11701-025-02781-9", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12464090/"], notes: "No NCT id identified; appears to be an investigator-initiated single-center data analysis rather than a registered trial." }
+
+# ============================ J&J MEDTECH ===================================
+- id: trial-target-monarch-bronchoscopy
+  type: trial
+  name: "TARGET (Transbronchial Biopsy Assisted by Robot Guidance in the Evaluation of Tumors of the Lung)"
+  nctId: "NCT04182815"
+  phase: "Pivotal"
+  status: completed
+  applicationAreas: [area-bronchoscopy-pulmonology]
+  platforms: [sys-monarch]
+  enrollment: 679
+  year: 2025
+  primaryEndpoint: "Diagnostic yield and navigational success of robotic-assisted bronchoscopy for peripheral pulmonary lesions, with adjudicated procedural safety (e.g., pneumothorax, bleeding, respiratory failure)"
+  outcomeSummary: "Across 679 patients at 21 global sites, the Monarch platform achieved 98.7% lesion reach and an overall diagnostic yield of 83.2% (with stricter methodology yielding 63.8%), with a safety profile comparable to non-robotic bronchoscopy."
+  resultStatus: positive
+  references: ["https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-new-clinical-data-for-the-monarchtm-platform-for-robotically-assisted-bronchoscopy"]
+  links:
+    - label: "CHEST journal publication"
+      url: "https://journal.chestnet.org/article/S0012-3692(25)00548-3/fulltext"
+  timeline:
+    date: "2019-12-01"
+    precision: month
+    dateBasis: trial-start
+    event: "TARGET trial study start (ClinicalTrials.gov registration)"
+    source: "https://clinicaltrials.gov/study/NCT04182815"
+    notes: "Exact day-level start date not independently verified; month/year taken as approximate based on registration timing."
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-new-clinical-data-for-the-monarchtm-platform-for-robotically-assisted-bronchoscopy", "https://journal.chestnet.org/article/S0012-3692(25)00548-3/fulltext"] }
+
+- id: trial-forte-ottava-gastric-bypass
+  type: trial
+  name: "FORTE (Safety and Performance of the OTTAVA Robotic System: A Prospective Multi-Center Evaluation)"
+  nctId: "NCT06709261"
+  phase: "IDE study"
+  status: completed
+  applicationAreas: [area-general-surgery]
+  platforms: [sys-ottava]
+  enrollment: 30
+  year: 2025
+  primaryEndpoint: "Safety and performance of the OTTAVA Robotic Surgical System through 30 days post-procedure in Roux-en-Y gastric bypass"
+  outcomeSummary: "Single-arm study of 30 patients across 6 US sites; all Roux-en-Y gastric bypass procedures were completed robotically with no conversions, meeting primary safety and performance endpoints, supporting J&J's January 2026 FDA De Novo submission."
+  resultStatus: positive
+  references: ["https://www.fiercebiotech.com/medtech/jjs-ottava-surgical-robot-meets-primary-endpoints-gastric-bypass-study", "https://clinicaltrials.gov/study/NCT06709261"]
+  links:
+    - label: "Clinical Trials Arena coverage"
+      url: "https://www.clinicaltrialsarena.com/news/jj-ottava-surgical-robot-gastric-bypass-surgery-study/"
+  timeline:
+    date: "2025-04-01"
+    precision: month
+    dateBasis: trial-start
+    event: "First OTTAVA clinical cases (Roux-en-Y gastric bypass) performed under the FORTE IDE study"
+    source: "https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-completion-of-first-cases-with-ottava-robotic-surgical-system"
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-completion-of-first-cases-with-ottava-robotic-surgical-system", "https://www.medtechdive.com/news/jjs-ottava-robot-meets-goals-in-gastric-bypass-study/819388/", "https://clinicaltrials.med.nyu.edu/clinicaltrial/2777/safety-performance-ottava-robotic/"] }
+
+- id: trial-velys-tka-alignment
+  type: trial
+  name: "Comparison of Alignment Achieved Using the VELYS Robotic-Assisted Solution Versus Manual Instrumentation in Total Knee Arthroplasty"
+  nctId: "NCT04730271"
+  phase: "Pivotal"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-velys]
+  enrollment: 200
+  year: 2025
+  primaryEndpoint: "Non-inferiority of hip-knee-ankle (HKA) alignment accuracy for robotic-assisted vs. manual TKA instrumentation (1.5-degree non-inferiority margin)"
+  outcomeSummary: "Multicenter, prospective, non-randomized 1:1 cohort study (100 VELYS, 100 manual) found VELYS non-inferior on HKA alignment with improved femoral/tibial component positioning accuracy and comparable early clinical outcomes during surgeon adoption."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11808256/", "PMID:39931150"]
+  links:
+    - label: "Journal of Experimental Orthopaedics publication"
+      url: "https://esskajournals.onlinelibrary.wiley.com/doi/10.1002/jeo2.70163"
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11808256/", "https://clinicaltrials.gov/study/NCT04730271"] }
+
+- id: trial-velys-tka-economic-outcomes
+  type: trial
+  name: "Early Clinical and Economic Outcomes for the VELYS Robotic-Assisted Solution Compared with Manual Instrumentation for Total Knee Arthroplasty"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-velys]
+  enrollment: 129509
+  year: 2024
+  primaryEndpoint: "90-day all-cause and knee-related revisit and readmission rates, and total hospital costs, for VELYS robotic-assisted vs. manual TKA"
+  outcomeSummary: "Claims-based analysis of 866 VELYS and 128,643 manual TKA cases found significantly lower 90-day all-cause revisits (13.9% vs 17.2%) and knee-related inpatient readmissions (53% lower) with VELYS, with no significant difference in total hospital costs."
+  resultStatus: positive
+  references: ["PMID:38866046", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11405097/"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pubmed.ncbi.nlm.nih.gov/38866046/", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11405097/"] }
+
+# ============================ STRUCTURAL HEART & VASCULAR ROBOTICS =========
+- id: trial-capstan-tmvr-fih
+  type: trial
+  name: "Capstan Medical TMVR Study: First-in-Human Evaluation"
+  nctId: "NCT06600191"
+  phase: "First-in-human"
+  status: recruiting
+  applicationAreas: [area-structural-heart]
+  platforms: [sys-capstan-tmvr]
+  enrollment: 10
+  year: 2025
+  primaryEndpoint: "Incidence of procedural success (successful valve deployment with freedom from death or heart-failure re-hospitalization through 30 days)"
+  outcomeSummary: "First two robotic-assisted transcatheter mitral valve replacements (March 2025, Santiago, Chile) reportedly eliminated mitral regurgitation with unobstructed left ventricular outflow tracts; study remains ongoing with a 5-year follow-up design."
+  resultStatus: ongoing
+  references: ["https://trial.medpath.com/clinical-trial/9b8776f5c046bb62/nct06600191-capstan-medical-tmvr-first-in-human-evaluation", "https://clinicaltrials.gov/study/NCT06600191"]
+  links:
+    - label: "First-in-human milestone coverage (Cardiac Interventions Today)"
+      url: "https://citoday.com/news/capstan-medicals-robotic-assisted-tmvr-platform-successfully-used-in-fih-procedures"
+  timeline:
+    date: "2025-02-24"
+    precision: day
+    dateBasis: trial-start
+    event: "Study start"
+    source: "https://trial.medpath.com/clinical-trial/9b8776f5c046bb62/nct06600191-capstan-medical-tmvr-first-in-human-evaluation"
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://trial.medpath.com/clinical-trial/9b8776f5c046bb62/nct06600191-capstan-medical-tmvr-first-in-human-evaluation", "https://www.massdevice.com/capstan-medical-first-in-human-robot-assisted-transcatheter-mitral-valve-replacement/"] }
+
+- id: trial-precision-grx
+  type: trial
+  name: "PRECISION GRX Registry"
+  nctId: "NCT03278301"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-vascular-endovascular]
+  platforms: [sys-corpath-grx]
+  enrollment: 980
+  year: 2025
+  primaryEndpoint: "Clinical success (<30% residual stenosis without in-hospital major adverse cardiac events) and technical success (clinical success without conversion to manual PCI)"
+  outcomeSummary: "Multicenter postmarket registry of 980 robotic-assisted PCI procedures (1,233 lesions) across 20 centers (2017-2020) found 98.1% clinical success and 89.2% technical success with no serious adverse events attributable to the robotic platform."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12418459/", "https://www.jscai.org/article/S2772-9303(25)01097-X/fulltext"]
+  links:
+    - label: "TCTMD coverage of PRECISION GRX results"
+      url: "https://www.tctmd.com/news/better-success-next-generation-robotic-pci-precision-grx"
+  timeline:
+    date: "2017-08-01"
+    precision: month
+    dateBasis: trial-start
+    event: "PRECISION GRX registry enrollment begins"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418459/"
+    notes: "Enrollment window reported as August 2017 to February 2020; exact day not specified in available sources, so first of month used per precision:month rule."
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12418459/", "https://www.jscai.org/article/S2772-9303(25)01097-X/fulltext", "https://www.tctmd.com/news/better-success-next-generation-robotic-pci-precision-grx"] }
+
+- id: trial-precision-corpath200
+  type: trial
+  name: "PRECISION Registry (CorPath 200)"
+  nctId: "NCT01917682"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-vascular-endovascular]
+  platforms: [sys-corpath-grx]
+  enrollment: 754
+  year: 2025
+  primaryEndpoint: "Clinical success (<30% residual stenosis without in-hospital major adverse cardiac events) and technical success"
+  outcomeSummary: "First-generation CorPath 200 postmarket registry (754 procedures, 950 lesions, 16 centers, September 2013-January 2017) found 96.9% clinical success and 89.6% technical success, establishing the safety baseline later exceeded by the CorPath GRX generation."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12418459/"]
+  timeline:
+    date: "2013-09-01"
+    precision: month
+    dateBasis: trial-start
+    event: "PRECISION registry enrollment begins (CorPath 200, first-generation system)"
+    source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12418459/"
+    notes: "This registry evaluated the predecessor CorPath 200 system; included as the historical baseline. Platform reference points to sys-corpath-grx as the entity representing the CorPath vascular robotics lineage; no separate CorPath 200 entity was created."
+  pulse: 2
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12418459/", "https://www.jscai.org/article/S2772-9303(25)01097-X/fulltext"] }
+
+- id: trial-tavipilot-saito-1a
+  type: trial
+  name: "SAITO-1A (TAVIPILOT Soft First-in-Human)"
+  phase: "First-in-human"
+  status: completed
+  applicationAreas: [area-structural-heart]
+  platforms: [dig-tavipilot]
+  enrollment: 10
+  year: 2025
+  primaryEndpoint: "Technical performance of TAVIPILOT Soft AI guidance during transfemoral TAVI (freedom from technical issues)"
+  outcomeSummary: "First clinical use of TAVIPILOT Soft (Clinique Pasteur, Toulouse, October 20-22, 2025) in 10 patients with severe aortic stenosis treated via transfemoral TAVI with an Edwards Sapien 3 valve; the AI guidance software performed without technical issues in 100% of procedures."
+  resultStatus: positive
+  references: ["https://www.massdevice.com/caranx-first-clinical-use-autonomous-robot-tavi/", "https://citoday.com/news/caranx-medicals-tavipilot-soft-used-in-first-clinical-cases"]
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.massdevice.com/caranx-first-clinical-use-autonomous-robot-tavi/", "https://citoday.com/news/caranx-medicals-tavipilot-soft-used-in-first-clinical-cases"], notes: "NCT id not verified/found for SAITO-1A in available sources; omitted per rule against guessing NCT ids. No verified trial-start date found, so timeline block omitted." }
+
+# ============================ ORTHOPEDIC & NEURO/SPINE ROBOTICS ============
+- id: trial-racer-knee
+  type: trial
+  name: "RACER-Knee (Robotic Arthroplasty Clinical and cost Effectiveness Randomised controlled trial)"
+  phase: "Pivotal"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-mako-total-knee]
+  primaryEndpoint: "Forgotten Joint Score (FJS) at 12 months, plus cost-effectiveness and surgical learning-curve analysis"
+  outcomeSummary: "UK multicentre, patient-blinded RCT comparing Mako robotic-assisted TKA against manual TKA with conventional instruments; a related 2025 analysis reported robotic-arm assisted TKA with MAKO was associated with improved functional outcomes versus manual TKA."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10277111/", "https://boneandjoint.org.uk/Article/10.1302/2633-1462.611.BJO-2025-0180.R1"]
+  links:
+    - label: "RACER-Knee study protocol (Bone & Joint Open)"
+      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10277111/"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10277111/", "https://boneandjoint.org.uk/Article/10.1302/2633-1462.611.BJO-2025-0180.R1"] }
+
+- id: trial-mako-functional-vs-mechanical-alignment
+  type: trial
+  name: "Functionally Aligned vs. Mechanically Aligned Robotic-Arm Assisted TKA (double-blinded RCT)"
+  phase: "Pivotal"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-mako-total-knee]
+  enrollment: 90
+  primaryEndpoint: "Patient-reported functional outcome scores comparing functional vs. mechanical alignment philosophies, both delivered via Mako robotic-arm assistance"
+  outcomeSummary: "Prospective double-blinded RCT comparing robotic-arm assisted functionally aligned TKA versus robotic-arm assisted mechanically aligned TKA, finding improved early functional outcomes with functional alignment while robotic assistance enabled precise, reproducible execution of both alignment strategies."
+  resultStatus: positive
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7027302/"]
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7027302/"] }
+
+- id: trial-mako-mechanical-vs-functional-soft-tissue
+  type: trial
+  name: "Mechanical Axis vs. Functional Alignment in Mako Robotic-Arm Assisted TKA"
+  phase: "Pivotal"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-mako-total-knee]
+  primaryEndpoint: "Comparison of mechanical axis with soft-tissue-release balancing vs. functional alignment with bony-resection balancing"
+  outcomeSummary: "Prospective RCT using Stryker Mako robotic-arm assisted technology comparing two balancing/alignment philosophies in total knee replacement; both approaches were deliverable with high precision via robotic assistance."
+  resultStatus: positive
+  references: ["https://pubmed.ncbi.nlm.nih.gov/35858944/", "https://clinicaltrials.gov/study/NCT04600583"]
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pubmed.ncbi.nlm.nih.gov/35858944/", "https://clinicaltrials.gov/study/NCT04600583"] }
+
+- id: trial-rosa-knee-accuracy-meta-analysis
+  type: trial
+  name: "Accuracy and Outcomes of ROSA Robotic-Arm TKA: Systematic Review and Meta-Analysis"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-rosa-knee]
+  primaryEndpoint: "Accuracy/precision of component positioning versus postoperative radiographic plan; functional outcome scores versus conventional TKA"
+  outcomeSummary: "Systematic review and meta-analysis of 17 studies found ROSA TKA achieved coronal/sagittal cutting accuracy within 0.61-1.87 degrees and improved early functional scores versus conventional TKA, with no difference in overall complication rates."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11345934/", "https://www.sciencedirect.com/science/article/pii/S2352344124001365"]
+  links:
+    - label: "Systematic review and meta-analysis (Journal of ISAKOS / open access)"
+      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345934/"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11345934/"] }
+
+- id: trial-rosa-knee-bone-cut-observational
+  type: trial
+  name: "Accuracy of ROSA Knee System in Bone Cuts Orientation During TKA"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-rosa-knee]
+  primaryEndpoint: "Deviation of intraoperative bone cut orientation from the robotic surgical plan"
+  outcomeSummary: "Observational study confirming high accuracy of femoral resection with the ROSA Knee System relative to plan, with greater variability observed on the tibial side."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12347779/", "https://www.mdpi.com/2077-0383/14/15/5205"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12347779/"] }
+
+- id: trial-cori-robotic-vs-conventional-uka
+  type: trial
+  name: "Robotic-Assisted (CORI/NAVIO) vs. Conventional Unicompartmental Knee Arthroplasty"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-cori]
+  primaryEndpoint: "Implant positioning accuracy and clinical/functional outcomes versus conventional UKA"
+  outcomeSummary: "Retrospective cohort study found robotic-assisted UKA (CORI/NAVIO-family handheld robotics) achieved higher implant positioning accuracy and better joint-line restitution than conventional UKA, with similar clinical outcomes and longer operative time."
+  resultStatus: positive
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8745819/"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8745819/"] }
+
+- id: trial-cori-navio-manual-tka-femoral-rotation
+  type: trial
+  name: "NAVIO/CORI Imageless Robotic vs. Manual TKA: Femoral Rotational Alignment RCT"
+  phase: "Pivotal"
+  status: completed
+  applicationAreas: [area-orthopedic-joint]
+  platforms: [sys-cori]
+  primaryEndpoint: "Femoral component rotational alignment accuracy versus manual TKA"
+  outcomeSummary: "Randomized controlled trial found robotic-assisted TKA using NAVIO/CORI imageless systems accurately restored femoral rotational alignment and yielded satisfactory clinical outcomes comparable to manual TKA."
+  resultStatus: positive
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9963242/"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9963242/"] }
+
+- id: trial-excelsius-gps-728-screws
+  type: trial
+  name: "Accuracy of Pedicle Screw Placement Using ExcelsiusGPS: Analysis of 728 Screws"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-spine-surgery]
+  platforms: [sys-excelsius-gps]
+  enrollment: 117
+  primaryEndpoint: "Pedicle screw placement accuracy by Gertzbein-Robbins scale (Grade A/B = clinically acceptable)"
+  outcomeSummary: "Multicenter series of 117 patients and 728 screws found a 96% clinically acceptable (Gertzbein-Robbins Grade A/B) pedicle screw placement rate with ExcelsiusGPS robotic navigation; male gender, revision surgery, and thoracic-level screws were associated with higher inaccuracy risk."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11687040/", "https://pubmed.ncbi.nlm.nih.gov/39592194/"]
+  links:
+    - label: "International Journal of Spine Surgery article"
+      url: "https://www.ijssurgery.com/content/18/6/712"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC11687040/", "https://www.ijssurgery.com/content/18/6/712"] }
+
+- id: trial-excelsius-gps-early-cases
+  type: trial
+  name: "ExcelsiusGPS Early Clinical Experience: Pedicle Screw Accuracy in First Operative Cases"
+  phase: "First-in-human"
+  status: completed
+  applicationAreas: [area-spine-surgery]
+  platforms: [sys-excelsius-gps]
+  enrollment: 2
+  primaryEndpoint: "Deviation of placed pedicle screws from planned trajectory (tip/tail deviation, angular offset)"
+  outcomeSummary: "Early feasibility case series from two of the first operative cases using ExcelsiusGPS reported mean tip deviation of 2.1 mm and all 8 screws graded clinically acceptable (88% Grade A, 12% Grade B) on the Gertzbein-Robbins scale."
+  resultStatus: positive
+  references: ["https://link.springer.com/article/10.1186/s41016-018-0131-x", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7398380/"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC7398380/"] }
+
+- id: trial-cirq-thoracolumbar-pedicle-screw
+  type: trial
+  name: "Cirq Robotic Assistance for Thoracolumbar Pedicle Screw Placement: Feasibility, Accuracy, and Safety"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-spine-surgery]
+  platforms: [sys-cirq]
+  enrollment: 21
+  primaryEndpoint: "Pedicle screw placement accuracy (Gertzbein-Robbins grade) versus conventional fluoroscopy-guided technique"
+  outcomeSummary: "Prospective comparison of 97 Cirq robotic-assisted screws (21 patients) versus 98 conventional fluoroscopy-guided screws (16 patients) found all Cirq-placed screws were clinically acceptable (Gertzbein-Robbins Grade A/B), demonstrating accuracy at least comparable to fluoroscopic guidance."
+  resultStatus: positive
+  references: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10293294/", "https://www.sciencedirect.com/science/article/pii/S277252942300005X"]
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10293294/"] }
+
+- id: trial-cirq-first-70-screws
+  type: trial
+  name: "Initial Intraoperative Experience with Cirq Robotic Alignment: First 70 Screws"
+  phase: "First-in-human"
+  status: completed
+  applicationAreas: [area-spine-surgery]
+  platforms: [sys-cirq]
+  enrollment: 70
+  primaryEndpoint: "Pedicle screw placement accuracy and per-screw operative time across the early learning curve"
+  outcomeSummary: "Early experience series of the first 70 Cirq-assisted pedicle screws found 92.85% Grade A placement with a steep learning curve — per-screw time fell from roughly 16 minutes in the earliest cases to under 5 minutes by the later cases."
+  resultStatus: positive
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8703981/"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8703981/"] }
+
+- id: trial-neuromate-neurolocate-dbs-accuracy
+  type: trial
+  name: "Application Accuracy of Neuromate Robot-Guided DBS Using the Frameless Neurolocate Registration System"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-neurosurgery]
+  platforms: [sys-neuromate]
+  primaryEndpoint: "Robotic targeting accuracy (mean radial/positional error) for frameless deep brain stimulation electrode placement"
+  outcomeSummary: "Clinical accuracy study of the neuromate robot's frameless Neurolocate registration system for DBS found a mean robot inaccuracy of 0.72 mm, supporting frameless robotic DBS as an alternative to frame-based stereotaxy."
+  resultStatus: positive
+  references: ["https://pubmed.ncbi.nlm.nih.gov/38093525/", "https://clinicaltrials.gov/study/NCT04712552"]
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://pubmed.ncbi.nlm.nih.gov/38093525/", "https://clinicaltrials.gov/study/NCT04712552"] }
+
+- id: trial-neuromate-robotic-arm-vs-frame-dbs
+  type: trial
+  name: "Robotic Arm vs. Stereotactic Frame in DBS Surgery for Movement Disorders: Retrospective Cohort"
+  phase: "Registry"
+  status: completed
+  applicationAreas: [area-neurosurgery]
+  platforms: [sys-neuromate]
+  primaryEndpoint: "Anatomical-radiological targeting accuracy and clinical efficacy/safety comparison between robot-assisted and frame-based DBS"
+  outcomeSummary: "Retrospective cohort study found neuromate robotic-arm assisted DBS slightly improved anatomical-radiological accuracy compared with stereotactic frame-based placement, with comparable clinical efficacy and safety between the two approaches."
+  resultStatus: positive
+  references: ["https://pubmed.ncbi.nlm.nih.gov/40794297/", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12343702/"]
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12343702/"] }
+
+# ============================ GENERAL/SOFT-TISSUE SURGERY CHALLENGERS ======
+- id: trial-hugo-expand-uro
+  type: trial
+  name: "Expand URO (Hugo RAS in Urologic Surgery)"
+  nctId: "NCT05696444"
+  phase: "Pivotal IDE study"
+  status: completed
+  applicationAreas: [area-urology]
+  platforms: [sys-hugo-ras]
+  enrollment: 137
+  year: 2025
+  primaryEndpoint: "Composite safety and effectiveness across prostatectomy, partial/radical nephrectomy, and cystectomy procedures performed with the Hugo RAS system."
+  outcomeSummary: "Largest US multicenter prospective IDE study of multiport robotic urologic surgery met its primary safety and effectiveness endpoints, with a 1.5% conversion rate to another robotic system, supporting the December 2025 FDA clearance."
+  resultStatus: positive
+  references: ["https://news.medtronic.com/2025-04-26-Medtronic-Expand-URO-U-S-clinical-trial-meets-safety-and-effectiveness-primary-endpoints-for-Hugo-TM-robotic-assisted-surgery-system", "https://clinicaltrials.gov/study/NCT05696444"]
+  links:
+    - label: "AUA 2025 presentation summary"
+      url: "https://www.urotoday.com/conference-highlights/aua-2025/aua-2025-prostate-cancer/159996-aua-2025-a-prospective-multi-center-study-assessing-effectiveness-safety-and-performance-of-the-hugo-robotic-assisted-surgery-system-in-the-us-urologic-population-primary-results-from-the-expand-uro-study.html"
+  timeline:
+    date: "2023-01-01"
+    precision: year
+    dateBasis: trial-start
+    event: "Expand URO IDE study start"
+    source: "https://clinicaltrials.gov/study/NCT05696444"
+    notes: "ClinicalTrials.gov start date verified only to year-level precision from available sources."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://news.medtronic.com/2025-04-26-Medtronic-Expand-URO-U-S-clinical-trial-meets-safety-and-effectiveness-primary-endpoints-for-Hugo-TM-robotic-assisted-surgery-system", "https://clinicaltrials.gov/study/NCT05696444"] }
+
+- id: trial-hugo-hernia-pivotal
+  type: trial
+  name: "Hugo RAS Pivotal Hernia Repair Study"
+  phase: "Pivotal IDE study"
+  status: completed
+  applicationAreas: [area-general-surgery]
+  platforms: [sys-hugo-ras]
+  year: 2025
+  primaryEndpoint: "Safety and effectiveness of Hugo RAS in robotic-assisted ventral/inguinal hernia repair."
+  outcomeSummary: "Medtronic announced positive topline results from its pivotal hernia repair study in September 2025, supporting the June 2026 FDA 510(k) submission for a general-surgery indication."
+  resultStatus: positive
+  references: ["https://news.medtronic.com/2026-06-03-Medtronic-submits-510-k-filings-to-expand-Hugo-TM-robotic-assisted-surgery-system-into-general-and-gynecologic-specialties-in-the-United-States"]
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://news.medtronic.com/2026-06-03-Medtronic-submits-510-k-filings-to-expand-Hugo-TM-robotic-assisted-surgery-system-into-general-and-gynecologic-specialties-in-the-United-States"], notes: "Exact trial name/registry ID not independently verified beyond Medtronic's press release; verify against a ClinicalTrials.gov record before promoting to curated." }
+
+- id: trial-versius-post-market-performance
+  type: trial
+  name: "Versius Post-Market Clinical Performance Study"
+  nctId: "NCT07096856"
+  phase: "Post-market study"
+  status: recruiting
+  applicationAreas: [area-general-surgery, area-colorectal-surgery, area-gynecology]
+  platforms: [sys-versius]
+  primaryEndpoint: "Real-world clinical performance and safety of the Versius Surgical System across soft-tissue indications."
+  outcomeSummary: "Ongoing post-market study sponsored by CMR Surgical to evaluate real-world performance of Versius; results not yet available."
+  resultStatus: ongoing
+  references: ["https://clinicaltrials.gov/study/NCT07096856"]
+  timeline:
+    date: "2025-12-01"
+    precision: month
+    dateBasis: trial-start
+    event: "Estimated study start"
+    source: "https://clinicaltrials.gov/study/NCT07096856"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://clinicaltrials.gov/study/NCT07096856"] }
+
+- id: trial-versius-volcano-colorectal
+  type: trial
+  name: "VOLCANO (Versius Ergonomics in Minimally Invasive Colorectal Resection)"
+  phase: "Randomized controlled trial"
+  status: completed
+  applicationAreas: [area-colorectal-surgery]
+  platforms: [sys-versius]
+  primaryEndpoint: "Surgeon ergonomic risk (RULA/REBA scoring) comparing robotic-assisted (Versius) versus laparoscopic colorectal resection."
+  outcomeSummary: "Randomized trial found that robotic-assisted surgery with Versius significantly reduced surgeon ergonomic risk compared with conventional laparoscopic colorectal resection."
+  resultStatus: positive
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11055713/"]
+  links:
+    - label: "VOLCANO randomised controlled trial (journal article)"
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11055713/"
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11055713/"] }
+
+- id: trial-senhance-colorectal-multicenter
+  type: trial
+  name: "Multi-Center Experience in Robotic Colorectal Surgery Using Senhance"
+  phase: "Retrospective multicenter cohort"
+  status: completed
+  applicationAreas: [area-colorectal-surgery]
+  platforms: [sys-senhance]
+  enrollment: 355
+  year: 2024
+  primaryEndpoint: "Perioperative outcomes (operative time, docking/console time, conversion rate) of robotic colorectal surgery performed with the Senhance system."
+  outcomeSummary: "Multicenter analysis of 355 colorectal procedures found Senhance-based robotic colorectal surgery feasible and safe, with a median operative time of about 147 minutes; authors noted a continued need for randomized comparisons against laparoscopic and other robotic platforms."
+  resultStatus: positive
+  references: ["https://link.springer.com/article/10.1007/s11701-024-02136-w"]
+  links:
+    - label: "Journal of Robotic Surgery multicenter Senhance colorectal analysis"
+      url: "https://link.springer.com/article/10.1007/s11701-024-02136-w"
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://link.springer.com/article/10.1007/s11701-024-02136-w"] }
+
+- id: trial-dexter-inguinal-hernia
+  type: trial
+  name: "RAS-Ahead: Robotic Minimally Invasive Inguinal Hernia Repair With Dexter"
+  nctId: "NCT05873582"
+  phase: "Prospective multicenter clinical investigation"
+  status: completed
+  applicationAreas: [area-general-surgery]
+  platforms: [sys-dexter]
+  primaryEndpoint: "Feasibility and safety of robotic-assisted inguinal hernia repair using the Dexter system."
+  outcomeSummary: "Prospective multicenter investigation supporting Distalmotion's Q4 2024 FDA De Novo clearance for inguinal hernia repair with Dexter."
+  resultStatus: positive
+  references: ["https://clinicaltrials.gov/study/NCT05873582", "https://link.springer.com/article/10.1007/s00464-024-11361-1"]
+  links:
+    - label: "Surgical Endoscopy: Dexter inguinal hernia repair multicenter study"
+      url: "https://link.springer.com/article/10.1007/s00464-024-11361-1"
+  timeline:
+    date: "2023-10-23"
+    precision: day
+    dateBasis: trial-start
+    event: "Study completion date"
+    source: "https://clinicaltrials.gov/study/NCT05873582"
+    notes: "timeline.date here reflects the verified completion date from ClinicalTrials.gov; the verified start date was not directly located in source excerpts."
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://clinicaltrials.gov/study/NCT05873582", "https://link.springer.com/article/10.1007/s00464-024-11361-1"] }
+
+- id: trial-dexter-raven-ventral-hernia
+  type: trial
+  name: "RAVEN (Dexter Robotic Ventral Hernia Repair Pivotal Trial)"
+  phase: "Pivotal trial"
+  status: recruiting
+  applicationAreas: [area-general-surgery]
+  platforms: [sys-dexter]
+  primaryEndpoint: "Safety and effectiveness of robotic-assisted ventral hernia repair using the Dexter system."
+  outcomeSummary: "Ongoing US pivotal trial (RAVEN) for ventral hernia repair with Dexter; as of April 2025 the trial had surpassed 25% enrollment, with results pending."
+  resultStatus: ongoing
+  references: ["https://www.globenewswire.com/news-release/2025/04/22/3065573/0/en/Distalmotion-Advances-US-Expansion-of-its-DEXTER-Surgical-Robot-with-Clinical-Milestones-and-System-Enhancements.html"]
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globenewswire.com/news-release/2025/04/22/3065573/0/en/Distalmotion-Advances-US-Expansion-of-its-DEXTER-Surgical-Robot-with-Clinical-Milestones-and-System-Enhancements.html"], notes: "NCT identifier for RAVEN not verified from available sources; omit nctId until confirmed." }
+
+- id: trial-mira-colectomy-ide
+  type: trial
+  name: "MIRA Colectomy IDE Study"
+  nctId: "NCT04703829"
+  phase: "IDE study"
+  status: completed
+  applicationAreas: [area-colorectal-surgery, area-general-surgery]
+  platforms: [sys-mira]
+  enrollment: 30
+  year: 2023
+  primaryEndpoint: "Successful completion of pre-defined procedural steps in colectomy without conversion to open surgery."
+  outcomeSummary: "Single-arm, three-site US IDE study of 30 patients met its primary efficacy endpoint, supporting MIRA's February 2024 FDA De Novo marketing authorization for colectomy."
+  resultStatus: positive
+  references: ["https://clinicaltrials.gov/study/NCT04703829", "https://virtualincision.com/virtual-incision-announces-publication-of-data-from-its-u-s-investigational-device-exemption-study-in-the-clinical-journal-diseases-of-colon-and-rectum/"]
+  links:
+    - label: "Virtual Incision IDE study publication announcement"
+      url: "https://virtualincision.com/virtual-incision-announces-publication-of-data-from-its-u-s-investigational-device-exemption-study-in-the-clinical-journal-diseases-of-colon-and-rectum/"
+  timeline:
+    date: "2021-08-01"
+    precision: month
+    dateBasis: trial-start
+    event: "IDE study start (first patient enrolled)"
+    source: "https://clinicaltrials.gov/study/NCT04703829"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://clinicaltrials.gov/study/NCT04703829", "https://virtualincision.com/virtual-incision-announces-publication-of-data-from-its-u-s-investigational-device-exemption-study-in-the-clinical-journal-diseases-of-colon-and-rectum/"] }
+
+- id: trial-spacemira-iss-demo
+  type: trial
+  name: "spaceMIRA International Space Station Telesurgery Demonstration"
+  phase: "First-in-human / technology demonstration"
+  status: completed
+  applicationAreas: [area-general-surgery]
+  platforms: [sys-mira]
+  year: 2024
+  primaryEndpoint: "Feasibility of remote telesurgical control of a miniaturized robotic system (simulated tissue tasks) under microgravity and high-latency conditions aboard the ISS."
+  outcomeSummary: "A modified MIRA device (spaceMIRA) was remotely operated by a surgeon in Nebraska to perform simulated surgical tasks aboard the ISS in a NASA-supported technology demonstration, the first such robotic surgery-related test in orbit."
+  resultStatus: positive
+  references: ["https://www.unmc.edu/newsroom/2024/02/26/virtual-incision-robotics-tested-aboard-iss/", "https://www.asme.org/topics-resources/content/robotic-surgeon-makes-rounds-in-orbit"]
+  links:
+    - label: "ASME: Robotic Surgeon Makes Rounds in Orbit"
+      url: "https://www.asme.org/topics-resources/content/robotic-surgeon-makes-rounds-in-orbit"
+  timeline:
+    date: "2024-02-01"
+    precision: month
+    dateBasis: trial-start
+    event: "spaceMIRA technology demonstration aboard the ISS"
+    source: "https://www.unmc.edu/newsroom/2024/02/26/virtual-incision-robotics-tested-aboard-iss/"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.unmc.edu/newsroom/2024/02/26/virtual-incision-robotics-tested-aboard-iss/", "https://www.asme.org/topics-resources/content/robotic-surgeon-makes-rounds-in-orbit"] }
+
+- id: trial-moon-maestro-first-in-human
+  type: trial
+  name: "Maestro System First-in-Human Study (Cholecystectomy)"
+  phase: "First-in-human"
+  status: completed
+  applicationAreas: [area-general-surgery]
+  platforms: [sys-maestro]
+  enrollment: 50
+  primaryEndpoint: "Feasibility and safety of the Maestro cooperative surgical robotics system in laparoscopic cholecystectomy."
+  outcomeSummary: "First-in-human study of 50 laparoscopic cholecystectomy procedures performed with the Maestro system at CHU Saint-Pierre in Brussels demonstrated feasibility, supporting subsequent FDA clearance."
+  resultStatus: positive
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10520184/"]
+  links:
+    - label: "First human surgery using the Maestro surgical assistance robotics device"
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10520184/"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10520184/", "https://www.fiercebiotech.com/medtech/moon-surgical-sets-robotic-assistant-launch-fda-clearance-first-human-study"] }
+
+- id: trial-hinotori-sacrocolpopexy-comparative
+  type: trial
+  name: "hinotori vs. da Vinci Robot-Assisted Sacrocolpopexy Comparative Study"
+  phase: "Retrospective comparative study"
+  status: completed
+  applicationAreas: [area-gynecology, area-urology]
+  platforms: [sys-hinotori]
+  enrollment: 23
+  year: 2025
+  primaryEndpoint: "Comparison of console/operative time and perioperative outcomes between hinotori and da Vinci for robot-assisted sacrocolpopexy."
+  outcomeSummary: "Single-center retrospective study of 23 patients found no significant difference in console time between hinotori and da Vinci, with a non-statistically-significant trend toward longer overall operative time in the hinotori group."
+  resultStatus: mixed
+  references: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12423727/"]
+  links:
+    - label: "hinotori vs. da Vinci sacrocolpopexy comparative study"
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12423727/"
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12423727/"] }
+
+- id: trial-toumai-urology-multicenter
+  type: trial
+  name: "Toumai Endoscopic Surgical System Urology Multicenter Registration Trial"
+  phase: "Registration/pivotal multicenter trial"
+  status: completed
+  applicationAreas: [area-urology]
+  platforms: [sys-toumai]
+  year: 2021
+  primaryEndpoint: "Safety and feasibility of the Toumai robotic system in urologic procedures including radical prostatectomy and partial nephrectomy, supporting NMPA registration."
+  outcomeSummary: "Multicenter registration trial completed enrollment in January 2021, including the first domestic (China) robot-assisted radical prostatectomy and partial nephrectomy performed with Toumai; results supported NMPA approval in January 2022."
+  resultStatus: positive
+  references: ["https://www.medbotsurgical.com/en/news/18.html", "https://microport.com/news/patient-enrollment-completed-for-clinical-trial-of-toumai-endoscopic-robot"]
+  links:
+    - label: "MicroPort: Toumai clinical trial enrollment completed"
+      url: "https://microport.com/news/patient-enrollment-completed-for-clinical-trial-of-toumai-endoscopic-robot"
+  timeline:
+    date: "2021-01-27"
+    precision: day
+    dateBasis: trial-start
+    event: "Multicenter registration trial enrollment completed"
+    source: "https://www.medbotsurgical.com/en/news/18.html"
+    notes: "Date reflects enrollment-completion, not study start; used as the best-verified milestone date available."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medbotsurgical.com/en/news/18.html", "https://microport.com/news/patient-enrollment-completed-for-clinical-trial-of-toumai-endoscopic-robot"] }
+
+# ============================ EMERGING GLOBAL PLAYERS (added in past-month refresh) ==
+- id: trial-ssi-mantra-intercontinental-telesurgery
+  type: trial
+  name: "World's First Intercontinental Robotic Cardiac Telesurgery (SSi Mantra 3)"
+  phase: "First-in-human / technology demonstration"
+  status: completed
+  applicationAreas: [area-cardiac-surgery]
+  platforms: [sys-ssi-mantra]
+  enrollment: 1
+  year: 2025
+  primaryEndpoint: "Technical feasibility and safety of remote robotic-assisted atrial septal defect closure performed across an intercontinental distance under real-world network latency."
+  outcomeSummary: "Dr. Sudhir Srivastava remotely performed a robotic atrial septal defect closure via the SSi Mantra 3, controlling the patient-side robot at Sri Aurobindo Institute of Medical Sciences (Indore, India) from IRCAD's headquarters in Strasbourg, France (~4,000 miles away), completing the procedure without technical issues at a network latency of 290-300ms."
+  resultStatus: positive
+  references: ["https://www.globenewswire.com/news-release/2025/07/22/3119456/0/en/SS-Innovations-Announces-Completion-of-World-s-First-Intercontinental-Robotic-Cardiac-Telesurgery.html", "https://www.therobotreport.com/ss-innovations-completes-intercontinental-robotic-cardiac-telesurgery-with-ssi-mantra/"]
+  links:
+    - label: "MassDevice coverage"
+      url: "https://www.massdevice.com/ss-innovations-first-intercontinental-robotic-cardiac-telesurgery/"
+  timeline:
+    date: "2025-07-19"
+    precision: day
+    dateBasis: trial-start
+    event: "World's first intercontinental robotic cardiac telesurgery (atrial septal defect closure) performed between Strasbourg, France and Indore, India"
+    source: "https://www.globenewswire.com/news-release/2025/07/22/3119456/0/en/SS-Innovations-Announces-Completion-of-World-s-First-Intercontinental-Robotic-Cardiac-Telesurgery.html"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globenewswire.com/news-release/2025/07/22/3119456/0/en/SS-Innovations-Announces-Completion-of-World-s-First-Intercontinental-Robotic-Cardiac-Telesurgery.html", "https://www.therobotreport.com/ss-innovations-completes-intercontinental-robotic-cardiac-telesurgery-with-ssi-mantra/"], notes: "Single-case technology demonstration rather than a registered multi-patient trial; included for its significance to the telesurgery/robotic cardiac surgery narrative." }

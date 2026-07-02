@@ -1,0 +1,245 @@
+# Companies — organizations that develop/market surgical robotics platforms.
+# Schema: schema/company.schema.json   |   See schema/DATA_DICTIONARY.md
+# id prefix: co-
+
+# ============================ INTUITIVE SURGICAL ===========================
+- id: co-intuitive-surgical
+  type: company
+  name: "Intuitive Surgical, Inc."
+  ticker: "ISRG"
+  hq: "Sunnyvale, California, USA"
+  website: "https://www.intuitive.com"
+  description: "Pioneer and market leader in robotic-assisted minimally invasive surgery; maker of the da Vinci family of multiport and single-port surgical systems and the Ion robotic bronchoscopy platform, plus a growing suite of digital/AI surgical-data products (My Intuitive, Case Insights)."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://isrg.intuitive.com/", "https://www.intuitive.com/en-us/about-us/company"] }
+
+# ============================ J&J MEDTECH ===================================
+- id: co-jnj-medtech
+  type: company
+  name: "Johnson & Johnson MedTech"
+  ticker: "JNJ"
+  hq: "Raritan, New Jersey, United States"
+  website: "https://www.jnjmedtech.com"
+  description: "The medical technology division of Johnson & Johnson, consolidating the Ethicon, DePuy Synthes, Biosense Webster, Abiomed, and CERENOVUS businesses under a single J&J MedTech brand (2024 rebrand). Its surgical robotics portfolio traces to the 2019 acquisition of Auris Health ($3.4B, originator of the Monarch robotic bronchoscopy platform) and Verb Surgical (a 2015 J&J/Google Verily joint venture whose technology stack J&J fully absorbed in 2019-2020 and folded into the OTTAVA general-surgery robot program)."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnj.com/media-center/press-releases/johnson-johnson-updates-the-brand-identity-of-its-medtech-company-brands", "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-agreement-to-acquire-remaining-stake-in-verb-surgical-inc", "https://www.verbsurgical.com/about/our-history/"] }
+
+# ============================ STRUCTURAL HEART & VASCULAR ROBOTICS =========
+- id: co-capstan-medical
+  type: company
+  name: "Capstan Medical"
+  hq: "Santa Cruz, California, USA"
+  website: "https://capstanmedical.com"
+  description: "Venture-backed medtech startup (founded 2020, emerged from the Santa Cruz incubator Occam Labs) developing a purpose-built robotic platform for transcatheter delivery of mitral and tricuspid valve implants. Founded by Dan Wallace (also founder of Hansen Medical) with CEO Maggie Nixon (20-year Intuitive Surgical veteran); backed by Intuitive Ventures, Eclipse, and Yu Galaxy. Completed the first-in-human robotic-assisted transcatheter mitral valve replacements in March 2025."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://capstanmedical.com/about-us/", "https://www.prnewswire.com/news-releases/capstan-medical-secures-110m-to-bring-first-of-its-kind-robotics-technology-to-heart-disease-patients-302328414.html", "https://www.medicaldesignandoutsourcing.com/capstan-medical-ceo-maggie-nixon-structural-heart-robotics-startup-valves/"] }
+
+- id: co-siemens-healthineers-endovascular-robotics
+  type: company
+  name: "Siemens Healthineers Endovascular Robotics (Corindus)"
+  ticker: "SHL"
+  hq: "Waltham, Massachusetts, USA (parent: Erlangen, Germany)"
+  website: "https://www.siemens-healthineers.com"
+  description: "Originally Corindus Vascular Robotics, developer of the CorPath vascular robotic platform for percutaneous coronary and peripheral vascular intervention; acquired by Siemens Healthineers in 2019 and rebranded Siemens Healthineers Endovascular Robotics. In May 2023 Siemens Healthineers discontinued CorPath GRX for cardiology/PCI use (withdrawn from that market by end of 2023, an approx. €329M charge) after adoption fell short of expectations, converting the business into an R&D effort focused on neurovascular robotics. In September 2025, Siemens Healthineers and Stryker announced a partnership to co-develop a next-generation robotic system for neurovascular (stroke/aneurysm) intervention."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://cardiovascularbusiness.com/topics/clinical/interventional-cardiology/corindus-acquired-back-2019-now-siemens-healthineers", "https://www.fiercebiotech.com/medtech/siemens-healthineers-profits-plummet-81-amid-exit-cardiology-robotics-slowed-covid-test", "https://www.dotmed.com/news/story/60482"] }
+
+- id: co-carvolix
+  type: company
+  name: "Carvolix (formerly Caranx Medical)"
+  hq: "Aix-en-Provence, France"
+  website: "https://www.carvolix.eu"
+  description: "French clinical-stage medtech company formed when Affluent Medical completed its acquisition of Caranx Medical and Artedrone on January 30, 2026, uniting AI-driven mini-robotics for interventional cardiology and stroke care under one entity. Caranx Medical (founded 2019 in Nice by Truffle Capital's Dr. Philippe Pouletty with Dr. Eric Sejor and Pierre Berthet-Rayne) developed TAVIPILOT, an AI-guided robotic system for transcatheter aortic valve implantation, and a mitral analog (MITRAPILOT). Backed by Truffle Capital and Edwards Lifesciences."
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.carvolix.eu/", "https://www.massdevice.com/affluent-medical-completes-acquisitions-rebrands-carvolix/", "https://www.massdevice.com/affluent-medical-acquire-caranx-artedrone/"] }
+
+# ============================ ORTHOPEDIC & NEURO/SPINE ROBOTICS ============
+- id: co-stryker
+  type: company
+  name: "Stryker"
+  ticker: "SYK"
+  hq: "Kalamazoo, Michigan, USA"
+  website: "https://www.stryker.com"
+  description: "Global medical technology company; its Mako SmartRobotics platform (Total Knee, Total Hip, Partial Knee, and Mako Spine) is among the highest-volume robotic-arm-assisted orthopedic systems worldwide. Also markets the newer Mako RPS handheld robotics platform for total knee arthroplasty."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html", "https://www.medtechdive.com/news/stryker-starts-limited-release-of-mako-rps-handheld-knee-robot/811779/"] }
+
+- id: co-zimmer-biomet
+  type: company
+  name: "Zimmer Biomet"
+  ticker: "ZBH"
+  hq: "Warsaw, Indiana, USA"
+  website: "https://www.zimmerbiomet.com"
+  description: "Global musculoskeletal medical technology company; markets the ROSA robotic platform family spanning knee, hip, shoulder, and neurosurgery/spine (ROSA ONE Brain), originally built on technology acquired with French robotics firm Medtech in 2016."
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.zimmerbiomet.com/en/products-and-solutions/zb-edge/robotics.html", "https://www.prnewswire.com/news-releases/zimmer-biomet-receives-us-fda-clearance-for-enhanced-version-of-rosa-knee-robotic-technology-302615106.html"] }
+
+- id: co-smith-nephew
+  type: company
+  name: "Smith+Nephew"
+  ticker: "SNN"
+  hq: "Watford, England, UK"
+  website: "https://www.smith-nephew.com"
+  description: "British multinational medical technology company; its Orthopaedics division markets the CORI Surgical System, a compact handheld robotics platform for total and unicompartmental knee arthroplasty, built on technology from its 2016 acquisition of Blue Belt Technologies."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.smith-nephew.com/en/health-care-professionals/products/orthopaedics/cori"] }
+
+- id: co-globus-medical
+  type: company
+  name: "Globus Medical"
+  ticker: "GMED"
+  hq: "Audubon, Pennsylvania, USA"
+  website: "https://www.globusmedical.com"
+  description: "Musculoskeletal medical device company focused on spine and orthopedics; markets the ExcelsiusGPS robotic navigation platform, Excelsius3D intraoperative imaging, and ExcelsiusHub navigation system. Completed an all-stock merger of equals with NuVasive on September 1, 2023, significantly expanding its spine and enabling-technology portfolio."
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globusmedical.com/musculoskeletal-solutions/excelsiustechnology/excelsiusgps/", "https://www.globenewswire.com/en/news-release/2023/09/01/2736012/0/en/Globus-Medical-Completes-Merger-with-NuVasive.html"] }
+
+- id: co-think-surgical
+  type: company
+  name: "THINK Surgical"
+  hq: "Fremont, California, USA"
+  website: "https://thinksurgical.com"
+  description: "Privately held orthopedic robotics company; markets the TSolution One active robotic system (hip and knee) and the smaller-footprint TMINI Miniature Robotic System for total knee arthroplasty."
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://thinksurgical.com", "https://www.prnewswire.com/news-releases/think-surgical-raises-100-million-to-accelerate-commercialization-of-robotic-surgery-products-301659676.html"] }
+
+- id: co-brainlab
+  type: company
+  name: "Brainlab"
+  hq: "Munich, Germany"
+  website: "https://www.brainlab.com"
+  description: "Privately held, founder-led German medical technology company specializing in software-driven surgical navigation, radiosurgery, and robotics; markets the Cirq robotic arm for spine and cranial procedures."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.brainlab.com/corporate-information/", "https://www.brainlab.com/press-releases-landingpage/brainlab-loop-x-mobile-imaging-robot-and-cirq-robotic-alignment-module-for-spine-receive-fda-clearance/"] }
+
+- id: co-renishaw
+  type: company
+  name: "Renishaw"
+  ticker: "RSW.L"
+  hq: "Wotton-under-Edge, England, UK"
+  website: "https://www.renishaw.com"
+  description: "UK precision engineering and metrology company whose Neurological Products division markets the neuromate stereotactic robot for functional and stereotactic neurosurgery, alongside the neuroinspire surgical planning software."
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.renishaw.com/en/neuromate-robotic-system-for-stereotactic-neurosurgery--10712", "https://www.renishaw.com/en/25654.aspx"] }
+
+# ============================ GENERAL/SOFT-TISSUE SURGERY CHALLENGERS ======
+- id: co-medtronic
+  type: company
+  name: "Medtronic"
+  ticker: "MDT"
+  hq: "Dublin, Ireland (operational HQ: Minneapolis, Minnesota, USA)"
+  website: "https://www.medtronic.com"
+  description: "Global medical device conglomerate; Surgical Robotics business includes the Hugo RAS soft-tissue robotic-assisted surgery system, the Mazor X Stealth Edition spine robotic guidance platform (via its 2018 acquisition of Mazor Robotics), StealthStation surgical navigation, and the Touch Surgery digital surgery ecosystem."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://news.medtronic.com/2026-06-03-Medtronic-submits-510-k-filings-to-expand-Hugo-TM-robotic-assisted-surgery-system-into-general-and-gynecologic-specialties-in-the-United-States", "https://www.medtronic.com"] }
+
+- id: co-cmr-surgical
+  type: company
+  name: "CMR Surgical"
+  hq: "Cambridge, United Kingdom"
+  website: "https://cmrsurgical.com"
+  description: "Privately held surgical robotics company developing the Versius modular multiport soft-tissue robotic system; second-most-utilized soft-tissue surgical robotic platform globally by procedure count, with commercialization now expanding into the United States."
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://us.cmrsurgical.com/news/cmr-surgical-secures-510k-clearance-of-its-versius-plus-robotic-surgical-system", "https://cmrsurgical.com"] }
+
+- id: co-asensus-surgical
+  type: company
+  name: "Asensus Surgical"
+  hq: "Durham, North Carolina, USA"
+  website: "https://www.asensus.com"
+  description: "Developer of the Senhance Surgical System and Intelligent Surgical Unit machine-vision/performance-guided-surgery technology. Formerly TransEnterix; acquired by KARL STORZ Endoscopy-America, Inc. in August 2024, which now owns and integrates the Senhance platform into its global portfolio (Asensus's next-gen Luna hardware program was discontinued post-acquisition)."
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.therobotreport.com/karl-storz-closes-acquisition-of-asensus-surgical/", "https://www.massdevice.com/asensus-shareholders-approve-karl-storz-merger/"] }
+
+- id: co-distalmotion
+  type: company
+  name: "Distalmotion"
+  hq: "Lausanne (Épalinges), Switzerland"
+  website: "https://www.distalmotion.com"
+  description: "Privately held Swiss surgical robotics company developing the Dexter surgical robotic system, a compact soft-tissue platform combining laparoscopic and robotic modalities; CE-marked since 2020 and progressively FDA-cleared across general surgery, gynecologic, and other soft-tissue indications since late 2024."
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.distalmotion.com/news/distalmotion_secures_third_fda_clearance_for_dexter_with_hysterectomy", "https://www.distalmotion.com"] }
+
+- id: co-momentis-surgical
+  type: company
+  name: "Momentis Surgical"
+  hq: "Tel Aviv, Israel (US subsidiary: Fort Lauderdale, Florida, USA)"
+  website: "https://www.momentissurgical.com"
+  description: "Formerly Memic Innovative Surgery; developer of the single-port Anovo robotic surgical platform (early development branded as the 'Sina' system) featuring miniature humanoid-shaped articulating arms, focused initially on transvaginal benign gynecologic surgery and expanding into general surgery (hernia repair)."
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.momentissurgical.com/about-momentis/", "https://www.prnewswire.com/news-releases/momentis-surgical-receives-fda-510k-clearance-for-second-generation-anovo-robotic-platform-introducing-haptic-feedback-and-dual-mode-articulation-302301074.html"] }
+
+- id: co-moon-surgical
+  type: company
+  name: "Moon Surgical"
+  hq: "Paris, France / San Carlos, California, USA"
+  website: "https://moonsurgical.com"
+  description: "Privately held company (formerly MastOR) developing the Maestro cooperative surgical robotics system, a table-mounted assistive platform designed to augment conventional laparoscopy rather than replace the surgeon at a console; backed by investors including Sofinnova Partners, NVIDIA, and J&J Innovation."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://moonsurgical.com/company", "https://www.fiercebiotech.com/medtech/moon-surgicals-robotic-or-helper-gets-commercial-green-light-fda"] }
+
+- id: co-vicarious-surgical
+  type: company
+  name: "Vicarious Surgical"
+  ticker: "RBOT"
+  hq: "Waltham, Massachusetts, USA"
+  website: "https://www.vicarioussurgical.com"
+  description: "Publicly traded (via 2021 SPAC merger) developer of the Vicarious Surgical System, a single-port platform combining virtual-reality visualization with miniaturized, human-like articulating robotic arms; pre-commercial, with an FDA Breakthrough Device Designation and ongoing preclinical/animal studies ahead of a planned FDA submission. In June 2026 the company received a NYSE delisting notice and trading in its shares was suspended, a significant setback amid its repeatedly delayed development timeline."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.massdevice.com/vicarious-surgical-moves-toward-design-freeze/", "https://www.medtechdive.com/news/vicarious-surgical-robot-gets-fda-breakthrough-status/568508/", "https://www.medtechdive.com/news/vicarious-surgical-receives-nyse-delisting-notice/813827/"], notes: "NYSE delisting notice (June 2026) is a major negative development for the company's public listing; does not necessarily affect device development status. Verify latest company status before promoting to curated." }
+
+- id: co-virtual-incision
+  type: company
+  name: "Virtual Incision"
+  hq: "Lincoln, Nebraska, USA"
+  website: "https://virtualincision.com"
+  description: "Developer of MIRA (Miniaturized In vivo Robotic Assistant), the first FDA-authorized miniaturized robotic-assisted surgery device; also flew a modified version, spaceMIRA, aboard the International Space Station in 2024 in a NASA-supported remote-surgery technology demonstration."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://virtualincision.com", "https://www.fiercebiotech.com/medtech/virtual-incision-pinches-de-novo-clearance-its-mira-miniaturized-surgical-robot"] }
+
+- id: co-medicaroid
+  type: company
+  name: "Medicaroid Corporation"
+  hq: "Kobe, Japan"
+  website: "https://www.medicaroid.com"
+  description: "Joint venture between Sysmex Corporation and Kawasaki Heavy Industries; developer of the hinotori Surgical Robot System, the first surgical robot developed and manufactured in Japan, commercialized domestically since 2020 and expanding into select overseas markets."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medicaroid.com", "https://www.sysmex-europe.com/company/news-and-events/news-listings/news-details/medicaroid-receives-japanese-regulatory-approval-for-the-hinotori-tm-surgical-robot-system-the-first-made-in-japan-robotic-assisted-surgery-system/"] }
+
+- id: co-microport-medbot
+  type: company
+  name: "MicroPort MedBot"
+  hq: "Shanghai, China"
+  website: "https://www.medbotsurgical.com"
+  description: "Subsidiary of Shanghai MicroPort Medical (Group) Co.; developer of the Toumai laparoscopic surgical robot family, the first NMPA-approved four-arm laparoscopic surgical robot developed in China, with both multiport and single-port (Toumai SP) configurations and an emphasis on tele-robotic surgery."
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://microport.com/news/microport-toumai-surgical-robot-receives-nmpa-approval-becoming-the-first-commercialized-four-arm-laparoscopic-surgical-robot-developed-in-china", "https://www.medbotsurgical.com/en/about"] }
+
+# ============================ EMERGING GLOBAL PLAYERS (added in past-month refresh) ==
+- id: co-ss-innovations
+  type: company
+  name: "SS Innovations International"
+  ticker: "SSII"
+  hq: "Gurugram, India (US subsidiary: Fort Lauderdale, Florida, USA)"
+  website: "https://ssinnovations.com"
+  description: "India's homegrown surgical robotics pioneer; developer of the SSi Mantra multi-specialty surgical robotic system and the SSi Mudra instrument line, notable for FDA-unmatched regulatory approval (CDSCO, India) specifically for telesurgery/teleproctoring and for a large installed base and cardiac-surgery focus across emerging markets. Filed a US FDA 510(k) premarket notification in December 2025; named Outstanding Company at the 2026 Surgical Robotics Industry Awards (June 2026)."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medtechdive.com/news/SS-Innovations-SSi-Mantra-robotFDA-510k-filing/807322/", "https://www.globenewswire.com/news-release/2026/06/30/3319802/0/en/ss-innovations-named-outstanding-company-winner-at-the-2026-surgical-robotics-industry-awards.html", "https://ssinnovations.com/ssi-mantra/"] }
+
+- id: co-lem-surgical
+  type: company
+  name: "LEM Surgical"
+  hq: "Bern, Switzerland"
+  website: "https://lemsurgical.com"
+  description: "Swiss surgical robotics startup developing the Dynamis Robotic Surgical System, marketed as the world's first 'surgical humanoid' — a multi-arm platform for spine surgery co-developed with NVIDIA's Physical AI/Jetson Thor toolsets. Received a second FDA 510(k) clearance in June 2026."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.biospace.com/press-releases/lem-surgical-announces-second-fda-510k-clearance-for-next-generation-humanoid-robotic-surgical-system", "https://lemsurgical.com/"] }
+
+- id: co-meril-life-sciences
+  type: company
+  name: "Meril Life Sciences"
+  hq: "Vapi, Gujarat, India"
+  website: "https://www.merillife.com"
+  description: "Indian medical device manufacturer spanning cardiovascular, orthopedic, and endosurgery products; developer of the MISSO Robotic System for orthopedic joint-replacement surgery."
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.massdevice.com/meril-unveils-misso-orthopedic-surgical-robot/", "https://www.merillife.com/our-products/orthopedics/misso-robotic-system"] }

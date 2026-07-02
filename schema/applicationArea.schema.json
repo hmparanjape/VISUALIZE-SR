@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "applicationArea.schema.json",
+  "title": "ApplicationArea",
+  "description": "A surgical specialty / clinical domain that robotic platforms, instruments, digital systems, or procedures are applied to.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "name", "category", "curation"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^area-[a-z0-9-]+$",
+      "description": "Stable kebab-case id prefixed with 'area-'."
+    },
+    "type": { "const": "applicationArea" },
+    "name": { "type": "string", "minLength": 1 },
+    "abbreviation": { "type": "string", "description": "e.g. TORS, TKA, PCI." },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Grouping used for filtering. See DATA_DICTIONARY.md for the recommended vocabulary."
+    },
+    "anatomy": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Anatomic structures / surgical targets involved, e.g. ['prostate', 'pelvis']."
+    },
+    "description": { "type": "string" },
+    "pulse": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Newsworthiness / attention score, 0-10 (10 = most recent coverage). Maintained by the update routine; drives label font size in the graph. Omit if unscored."
+    },
+    "curation": { "$ref": "#/definitions/curation" }
+  },
+  "definitions": {
+    "curation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "lastUpdated"],
+      "properties": {
+        "status": { "enum": ["draft", "curated"] },
+        "lastUpdated": { "type": "string", "format": "date" },
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

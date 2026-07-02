@@ -1,0 +1,129 @@
+# Application areas — surgical specialties / clinical domains that robotic
+# platforms, instruments, digital systems, and procedures are applied to.
+# Schema: schema/applicationArea.schema.json   |   See schema/DATA_DICTIONARY.md
+# id prefix: area-
+#
+# This is the FIXED vocabulary of application areas for VISUALIZE-SR. Reuse these
+# exact ids in platforms.yaml (`usedIn`) and trials.yaml (`applicationAreas`) —
+# do not coin near-duplicate area ids/names for new platforms or trials; if a
+# genuinely new specialty is needed, add it here first with its own category.
+
+- id: area-general-surgery
+  type: applicationArea
+  name: "General & Soft-Tissue Surgery"
+  category: "Soft tissue / general surgery"
+  anatomy: ["abdomen", "gallbladder", "hernia (inguinal/ventral)", "foregut", "bariatric"]
+  description: "Laparoscopic/robotic-assisted procedures on the abdominal cavity and abdominal wall, including cholecystectomy, hernia repair, foregut, and bariatric surgery — the highest-volume application for multiport and single-port robotic systems."
+  pulse: 6
+  curation: { status: draft, lastUpdated: 2026-07-02, sources: ["https://www.fda.gov/medical-devices/surgery-devices/robotically-assisted-surgical-devices"] }
+
+- id: area-colorectal-surgery
+  type: applicationArea
+  name: "Colorectal Surgery"
+  category: "Soft tissue / general surgery"
+  anatomy: ["colon", "rectum", "pelvis"]
+  description: "Robotic-assisted resection of colorectal cancer and benign colorectal disease; one of the most extensively studied robotic general-surgery indications given the pelvic dissection advantages of wristed instrumentation."
+  pulse: 5
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-urology
+  type: applicationArea
+  name: "Urologic Surgery"
+  category: "Urologic & gynecologic surgery"
+  anatomy: ["prostate", "kidney", "bladder", "ureter"]
+  description: "Robotic-assisted radical prostatectomy, partial/radical nephrectomy, and cystectomy — the founding indication for multiport robotic surgery and still its largest procedure volume."
+  pulse: 6
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-gynecology
+  type: applicationArea
+  name: "Gynecologic Surgery"
+  category: "Urologic & gynecologic surgery"
+  anatomy: ["uterus", "ovary", "pelvis"]
+  description: "Robotic-assisted hysterectomy, myomectomy, and other benign and oncologic gynecologic procedures."
+  pulse: 4
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-cardiac-surgery
+  type: applicationArea
+  name: "Cardiac Surgery"
+  category: "Cardiothoracic & structural heart"
+  anatomy: ["mitral valve", "coronary arteries", "left atrium"]
+  description: "Robotic-assisted mitral valve repair, atrial fibrillation (Maze) procedures, and totally endoscopic coronary artery bypass performed with wristed multiport and single-port systems."
+  pulse: 5
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-structural-heart
+  type: applicationArea
+  name: "Structural Heart (Transcatheter Robotics)"
+  category: "Cardiothoracic & structural heart"
+  abbreviation: "SHD robotics"
+  anatomy: ["mitral valve", "tricuspid valve", "left atrium", "interatrial septum"]
+  description: "An emerging application of robotic steerable-catheter technology to transcatheter structural heart repair (e.g. robotically delivered transcatheter mitral/tricuspid valve repair), distinct from open/endoscopic robotic cardiac surgery."
+  pulse: 7
+  curation: { status: draft, lastUpdated: 2026-07-02, notes: "Nascent field; verify platform-level claims closely as most entrants are pre-commercial (first-in-human / early feasibility stage)." }
+
+- id: area-thoracic-surgery
+  type: applicationArea
+  name: "Thoracic Surgery"
+  category: "Cardiothoracic & structural heart"
+  anatomy: ["lung", "mediastinum", "esophagus"]
+  description: "Robotic-assisted lobectomy, segmentectomy, mediastinal mass resection, and esophagectomy."
+  pulse: 4
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-neurosurgery
+  type: applicationArea
+  name: "Neurosurgery"
+  category: "Neurosurgery & spine"
+  anatomy: ["brain", "skull base"]
+  description: "Stereotactic robotic assistance for brain biopsy, deep brain stimulation (DBS) lead placement, stereo-EEG electrode placement, and tumor access planning."
+  pulse: 5
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-spine-surgery
+  type: applicationArea
+  name: "Spine Surgery"
+  category: "Neurosurgery & spine"
+  anatomy: ["vertebral column", "pedicle"]
+  description: "Robotic-assisted pedicle screw placement and spinal fusion navigation/guidance."
+  pulse: 5
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-orthopedic-joint
+  type: applicationArea
+  name: "Orthopedic Joint Replacement"
+  abbreviation: "TKA/THA"
+  category: "Orthopedic & musculoskeletal"
+  anatomy: ["knee", "hip"]
+  description: "Robotic-assisted total and partial knee arthroplasty and total hip arthroplasty, using preoperative CT or intraoperative imaging to guide implant placement."
+  pulse: 6
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-bronchoscopy-pulmonology
+  type: applicationArea
+  name: "Bronchoscopy & Pulmonology"
+  category: "Endoscopic, endoluminal & vascular access"
+  anatomy: ["bronchial tree", "peripheral lung"]
+  description: "Robotic-assisted bronchoscopy for navigation to peripheral pulmonary nodules for biopsy and, increasingly, localized therapy — a fast-growing indication driven by lung-cancer screening volumes."
+  pulse: 7
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-vascular-endovascular
+  type: applicationArea
+  name: "Vascular & Endovascular Intervention"
+  category: "Endoscopic, endoluminal & vascular access"
+  anatomy: ["coronary arteries", "peripheral vasculature"]
+  description: "Robotic-assisted percutaneous coronary intervention (PCI) and peripheral vascular intervention, using a robotic arm to manipulate guidewires/catheters/stents from a radiation-shielded cockpit."
+  pulse: 4
+  curation: { status: draft, lastUpdated: 2026-07-02 }
+
+- id: area-ent-transoral
+  type: applicationArea
+  name: "Head & Neck / Transoral Surgery"
+  abbreviation: "TORS"
+  category: "Head & neck (ENT)"
+  anatomy: ["oropharynx", "larynx", "base of tongue"]
+  description: "Transoral robotic surgery (TORS) for oropharyngeal and laryngeal tumor resection, enabled by single-port and articulating instrument access through the mouth."
+  pulse: 4
+  curation: { status: draft, lastUpdated: 2026-07-02 }

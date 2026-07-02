@@ -1,0 +1,1075 @@
+# Platforms — robotic systems, instrument/accessory systems, digital/AI/software
+# systems, and named robotic-assisted procedures.
+# Schema: schema/platform.schema.json   |   See schema/DATA_DICTIONARY.md
+# id prefix encodes platformType: sys-=system, instr-=instrument, dig-=digital, proc-=procedure
+# `company` and every `usedIn` id must resolve (build:data enforces this).
+
+# ============================ INTUITIVE SURGICAL ===========================
+- id: sys-da-vinci-xi
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "da Vinci Xi"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-thoracic-surgery, area-cardiac-surgery, area-ent-transoral]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared April 2014 as Intuitive's fourth-generation multiport system; broad indications since expanded across general, urologic, gynecologic, thoracic, cardiac, and transoral (ENT) surgery. Remains the most widely installed da Vinci platform worldwide."
+  mechanism: "Patient-cart-mounted multiport robotic arms with wristed EndoWrist instruments and a fully articulating 3D HD endoscope, controlled by a surgeon at an immersive console; features include Firefly fluorescence imaging, integrated table motion, and thinner, boom-mounted arms optimized for multi-quadrant access."
+  description: "Intuitive's fourth-generation, most widely deployed multiport da Vinci system, still in active production and use alongside da Vinci 5."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/xi"
+  timeline:
+    date: "2014-04-01"
+    precision: month
+    dateBasis: fda-clearance
+    event: "FDA clearance and U.S. introduction of the da Vinci Xi Surgical System"
+    source: "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-surgical-announces-new-da-vincir-xitm-surgical-system/"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://isrg.intuitive.com/news-releases/news-release-details/intuitive-surgical-announces-new-da-vincir-xitm-surgical-system/", "https://www.intuitive.com/en-us/products-and-services/da-vinci/xi"] }
+
+- id: sys-da-vinci-x
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "da Vinci X"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-thoracic-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared May 2017 as a value-oriented multiport system sharing the Xi's vision cart, surgeon console, and core instrument/vision technology on a more cost-accessible arm architecture; CE marked shortly before U.S. clearance in the same year."
+  mechanism: "Multiport robotic arms and wristed EndoWrist instruments on the same core architecture as da Vinci Xi, offered as a lower-cost entry point for hospitals building a robotics program."
+  description: "Intended as a robotics-program entry point that standardizes instruments/vision with da Vinci Xi at lower system cost."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/x"
+  timeline:
+    date: "2017-05-30"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of the da Vinci X Surgical System"
+    source: "https://www.globenewswire.com/news-release/2017/05/30/1000192/0/en/Intuitive-Surgical-Receives-FDA-Clearance-for-Latest-da-Vinci-Robotic-Assisted-Surgical-System.html"
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globenewswire.com/news-release/2017/05/30/1000192/0/en/Intuitive-Surgical-Receives-FDA-Clearance-for-Latest-da-Vinci-Robotic-Assisted-Surgical-System.html", "https://www.intuitive.com/en-us/products-and-services/da-vinci/x"] }
+
+- id: sys-da-vinci-5
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "da Vinci 5"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-thoracic-surgery, area-cardiac-surgery, area-ent-transoral]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared March 14, 2024 for the same specialties/procedures as da Vinci Xi except cardiac and pediatric indications (and one hysterectomy/myomectomy force-feedback contraindication); FDA subsequently cleared da Vinci 5 for certain cardiac procedures (mitral valve repair, IMA mobilization) in January 2026. CE mark for adult/pediatric abdominopelvic and thoracoscopic use followed on July 2, 2025."
+  mechanism: "Fifth-generation multiport system with over 10,000x the onboard computing power of da Vinci Xi, new Force Feedback instruments that let surgeons feel tissue resistance, and real-time surgical data/analytics capabilities (Case Insights) built into the console."
+  description: "Newest-generation da Vinci, Intuitive's fastest-ramping system launch, introducing force feedback and expanded onboard AI/data capture; being rolled out alongside continued Xi/X sales."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/5"
+  timeline:
+    date: "2024-03-14"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of the fifth-generation da Vinci 5 Surgical System"
+    source: "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic"
+  pulse: 10
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic", "https://isrg.intuitive.com/news-releases/news-release-details/da-vinci-5-cleared-cardiac-procedures/", "https://investor.intuitivesurgical.com/news-releases/news-release-details/intuitives-da-vinci-5-surgical-system-receives-ce-mark", "https://www.intuitive.com/en-us/products-and-services/da-vinci/5"] }
+
+- id: sys-da-vinci-sp
+  type: platform
+  platformType: system
+  subtype: "Single-port robotic system"
+  name: "da Vinci SP"
+  company: co-intuitive-surgical
+  usedIn: [area-urology, area-ent-transoral, area-colorectal-surgery, area-general-surgery, area-thoracic-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared May 2018 for single-port urologic procedures; indications since expanded via multiple 510(k)s to transoral otolaryngology (2019), transabdominal colorectal procedures, transanal local excision/resection (May 2025), and additional general-surgery procedures including inguinal hernia repair, cholecystectomy, and appendectomy (December 2025). CE marked January 2024."
+  mechanism: "Single 25mm arm/cannula delivers three multi-jointed, elbowed EndoWrist SP instruments plus a fully wristed 3D HD endoscope through one incision or natural orifice, maintaining intracorporeal triangulation for deep, narrow surgical access."
+  description: "Intuitive's single-port platform, purpose-built for access-limited procedures (transoral, transanal, retroperitoneal) where a single small incision or natural orifice is advantageous."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/sp"
+  timeline:
+    date: "2018-05-31"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA clearance of the da Vinci SP Surgical System for single-port urologic surgical procedures"
+    source: "https://www.mpo-mag.com/contents/view_breaking-news/2018-06-01/fda-oks-intuitive-surgicals-da-vinci-sp-surgical-system-for-single-port-urologic-procedures/"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.mpo-mag.com/contents/view_breaking-news/2018-06-01/fda-oks-intuitive-surgicals-da-vinci-sp-surgical-system-for-single-port-urologic-procedures/", "https://isrg.intuitive.com/news-releases/news-release-details/us-fda-clears-da-vinci-sp-certain-transoral-otolaryngology/", "https://www.globenewswire.com/news-release/2025/05/01/3072495/7637/en/Intuitive-Announces-FDA-Clearance-of-da-Vinci-Single-Port-for-Transanal-Local-Excision-Resection.html", "https://www.intuitive.com/en-us/products-and-services/da-vinci/sp"] }
+
+- id: sys-ion
+  type: platform
+  platformType: system
+  subtype: "Robotic bronchoscopy platform"
+  name: "Ion Endoluminal System"
+  company: co-intuitive-surgical
+  usedIn: [area-bronchoscopy-pulmonology]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA cleared February 19, 2019 to enable minimally invasive biopsy in the peripheral lung; subsequent 510(k) clearances have added AI-enhanced navigation software and expanded imaging integration."
+  mechanism: "Ultra-thin, highly articulated catheter with fiber-optic shape-sensing technology that measures the catheter's shape hundreds of times per second, enabling navigation deep into small peripheral airways to biopsy hard-to-reach pulmonary nodules under robotic control from a bedside cart and controller."
+  description: "Intuitive's robotic bronchoscopy platform, separate from the da Vinci line, targeting early lung-cancer diagnosis via peripheral nodule biopsy; a fast-growing part of the portfolio driven by lung-cancer screening volumes."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/ion"
+  timeline:
+    date: "2019-02-19"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA clearance of the Ion endoluminal system for minimally invasive biopsy in the peripheral lung"
+    source: "https://www.globenewswire.com/news-release/2019/02/19/1736393/0/en/U-S-FDA-Grants-Clearance-for-Ion-by-Intuitive.html"
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globenewswire.com/news-release/2019/02/19/1736393/0/en/U-S-FDA-Grants-Clearance-for-Ion-by-Intuitive.html", "https://www.intuitive.com/en-us/products-and-services/ion", "https://www.massdevice.com/intuitive-expanded-fda-nod-ai-imaging-ion/"] }
+
+- id: instr-endowrist
+  type: platform
+  platformType: instrument
+  subtype: "Wristed instrument platform"
+  name: "EndoWrist Instruments"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-thoracic-surgery, area-cardiac-surgery, area-ent-transoral]
+  regulatoryStatus: approved
+  regulatoryDetail: "Cleared as a series of FDA 510(k)s over multiple product generations spanning da Vinci Si, X, Xi, SP, and 5; individual instrument tips (scissors, forceps, needle drivers, vessel sealers, staplers) each carry their own clearance history."
+  mechanism: "Cable-driven wristed instrument tips (modeled on the human wrist) mounted at the end of da Vinci robotic arms, providing 7 degrees of freedom with tremor filtration and motion scaling to translate the surgeon's hand movements into precise, miniaturized tool motion."
+  description: "The core interchangeable wristed-instrument line used across the da Vinci multiport system family (scissors, graspers, needle drivers, energy/vessel-sealing devices, and staplers)."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/instruments"
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.intuitive.com/en-us/products-and-services/da-vinci/instruments", "https://www.davincisurgerycommunity.com/instrumentation"] }
+
+- id: instr-endowrist-sp
+  type: platform
+  platformType: instrument
+  subtype: "Wristed instrument platform"
+  name: "EndoWrist SP Instruments"
+  company: co-intuitive-surgical
+  usedIn: [area-urology, area-ent-transoral, area-colorectal-surgery, area-general-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "Cleared alongside the da Vinci SP Surgical System (FDA 510(k), May 2018) and expanded with subsequent SP indication and instrument clearances, including the SureForm 45 stapler for da Vinci SP (April 2025)."
+  mechanism: "Three multi-jointed, elbowed 6mm wristed instruments plus a fully wristed 3D HD endoscope, all emerging through and triangulated around a single cannula to avoid external collisions in narrow surgical corridors."
+  description: "The dedicated instrument set for the single-port da Vinci SP system, distinct in design from standard multiport EndoWrist instruments."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/sp"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.sages.org/publications/tavac/da-vinci-sp-surgical-system-endowrist-sp-instruments-and-accessories/", "https://www.urologytimes.com/view/fda-clears-stapler-for-use-with-da-vinci-sp-surgical-system"] }
+
+- id: instr-sureform-stapler
+  type: platform
+  platformType: instrument
+  subtype: "Stapling/instrument system"
+  name: "SureForm Stapler (formerly EndoWrist Stapler)"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-thoracic-surgery, area-urology, area-gynecology]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared as the da Vinci Xi EndoWrist Stapler 30 in March 2016, the first wristed stapler for a robotic surgical system; the line has since been rebranded SureForm with SmartFire tissue-compression-sensing technology and expanded to 45mm/60mm reloads across da Vinci Xi, X, 5, and (as of April 2025) SP."
+  mechanism: "Fully wristed, cable-driven robotic linear stapler controlled from the da Vinci surgeon console; SmartFire technology monitors tissue compression before and during firing and automatically adjusts firing speed to optimize the staple line."
+  description: "Intuitive's robotic stapling instrument line, used for transection, resection, and anastomosis creation across general, colorectal, thoracic, urologic, and gynecologic robotic procedures."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/da-vinci/stapling"
+  timeline:
+    date: "2016-03-01"
+    precision: month
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of the da Vinci Xi EndoWrist Stapler 30 instruments and reloads, the first wristed robotic stapler"
+    source: "https://investor.intuitivesurgical.com/news-releases/news-release-details/intuitive-surgical-announces-us-clearance-da-vinci-xi-endowrist"
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://investor.intuitivesurgical.com/news-releases/news-release-details/intuitive-surgical-announces-us-clearance-da-vinci-xi-endowrist", "https://www.intuitive.com/en-us/products-and-services/da-vinci/stapling", "https://www.urologytimes.com/view/fda-clears-stapler-for-use-with-da-vinci-sp-surgical-system"] }
+
+- id: dig-my-intuitive
+  type: platform
+  platformType: digital
+  subtype: "Surgical data & analytics platform"
+  name: "My Intuitive"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-thoracic-surgery, area-cardiac-surgery, area-ent-transoral, area-bronchoscopy-pulmonology]
+  regulatoryStatus: approved
+  regulatoryDetail: "Commercially available surgeon/care-team portal and mobile app (iOS/Android/web); not a regulated medical device requiring FDA clearance, but HITRUST- and NIST-Cybersecurity-Framework-certified for data privacy and security."
+  mechanism: "Cloud-connected portal that aggregates da Vinci and Ion case data, instrument usage, and training history, and benchmarks a surgeon's or program's metrics against national trends; also syncs ergonomic/energy preferences across da Vinci consoles."
+  description: "Intuitive's flagship digital touchpoint for surgeons and care teams, serving as the entry point to the broader digital ecosystem including the AI-powered Case Insights module (part of 'My Intuitive+', which requires da Vinci 5)."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/digital-solutions/my-intuitive/my-intuitive"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.intuitive.com/en-us/digital-solutions/my-intuitive/my-intuitive", "https://www.intuitive.com/en-us/products-and-services/intuitive-hub", "https://www.fastcompany.com/90767790/how-a-simple-app-helps-surgeons-continuously-sharpen-their-techniques"] }
+
+- id: dig-intuitive-hub
+  type: platform
+  platformType: digital
+  subtype: "Surgical data & analytics platform"
+  name: "Intuitive Hub (Case Insights)"
+  company: co-intuitive-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-thoracic-surgery, area-cardiac-surgery, area-ent-transoral]
+  regulatoryStatus: approved
+  regulatoryDetail: "Commercially available OR video/data and AI case-analysis platform; add-on to the da Vinci ecosystem rather than an independently FDA-cleared therapeutic device."
+  mechanism: "Captures and stores clinical video, images, and audio from da Vinci procedures for collaboration and review, and (via the Case Insights module) combines da Vinci system/kinematic data with AI video analysis to surface objective, surgeon-specific performance insights."
+  description: "Intuitive's OR data-capture and AI-driven case-review platform; Case Insights is bundled into the higher tier 'My Intuitive+' subscription and requires a da Vinci 5 system."
+  links:
+    - label: "Product page"
+      url: "https://www.intuitive.com/en-us/products-and-services/intuitive-hub"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.intuitive.com/en-us/products-and-services/intuitive-hub", "https://www.intuitive.com/en-us/about-us/newsroom/integrated-intelligence", "https://www.medtechdive.com/news/ISRG-Intuitive-Surgical-Tony-Jarc-AI-robots/692914/"] }
+
+# ============================ J&J MEDTECH ===================================
+- id: sys-monarch
+  type: platform
+  platformType: system
+  subtype: "Robotic bronchoscopy platform"
+  name: "Monarch Platform"
+  company: co-jnj-medtech
+  usedIn: [area-bronchoscopy-pulmonology, area-urology]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared March 2018 for diagnostic and therapeutic bronchoscopic procedures (originally under Auris Health, acquired by J&J in 2019); expanded 510(k) clearance for endourological (urology) procedures in May 2022, making it the first multispecialty flexible robotic platform for both bronchoscopy and urology. A further 510(k) clearance for the MONARCH QUEST navigation software (AI-powered algorithms with live cone-beam CT integration via GE HealthCare's OEC 3D system) followed in 2024-2025."
+  mechanism: "Thin, flexible robotically-steered endoscope with electromagnetic navigation and integrated vision, providing minimally invasive access through the airway (bronchoscopy) or urinary tract (endourology) to reach peripheral targets such as lung nodules for biopsy."
+  description: "Originally developed by Auris Health and acquired by Johnson & Johnson in 2019; the first robotic platform to combine flexible robotic bronchoscopy and urologic endoscopy on a shared technology base."
+  links:
+    - label: "Product page"
+      url: "https://www.jnjmedtech.com/en-US/products/robotics/monarch-platform/bronchoscopy/"
+  timeline:
+    date: "2018-03-26"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of the Monarch Platform for diagnostic and therapeutic bronchoscopic procedures (under Auris Health, pre-J&J acquisition)"
+    source: "https://www.itnonline.com/content/auris-health-unveils-fda-cleared-monarch-platform-robotic-bronchoscopy"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnjmedtech.com/en-US/products/robotics/monarch-platform/bronchoscopy/", "https://www.massdevice.com/fda-clears-jjs-ethicons-monarch-surgical-robot-for-urology-procedures/", "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-johnson-medtech-announces-clearance-of-monarchtm-quest-for-enhanced-robotic-assisted-bronchoscopy/"] }
+
+- id: sys-ottava
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "OTTAVA Robotic Surgical System"
+  company: co-jnj-medtech
+  usedIn: [area-general-surgery]
+  regulatoryStatus: investigational
+  regulatoryDetail: "Investigational; not yet commercially available. FDA approved an IDE in late 2024 enabling a US clinical study (FORTE, Roux-en-Y gastric bypass); first clinical cases completed April 2025. J&J MedTech filed a De Novo classification request with the FDA on January 7, 2026 covering multiple upper-abdomen general-surgery procedures (gastric bypass, gastric sleeve, small bowel resection, hiatal hernia repair). A second IDE, for inguinal hernia repair, was approved in late 2025."
+  mechanism: "Multi-arm, multiport soft-tissue surgical robot with a surgeon console, designed as a multi-specialty platform combining J&J's Ethicon instrumentation and Verb Surgical/Auris-derived digital and robotics technology stack."
+  description: "J&J MedTech's general (soft-tissue) surgery robotic system, developed over more than a decade combining technology from the Verb Surgical joint venture (with Google Verily) and surgical robotics/navigation expertise from the 2019 Auris Health acquisition; publicly named OTTAVA in 2020."
+  timeline:
+    date: "2025-04-01"
+    precision: month
+    dateBasis: trial-start
+    event: "First clinical cases (Roux-en-Y gastric bypass) completed in the FORTE IDE clinical study at Memorial Hermann-Texas Medical Center"
+    source: "https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-completion-of-first-cases-with-ottava-robotic-surgical-system"
+    notes: "IDE approval occurred in late 2024 (~1 month after October 2024 submission); the first actual surgical cases under that IDE were announced April 14, 2025, which is used here as the trial-start proxy since a precise first-enrollment date was not separately verified."
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-completion-of-first-cases-with-ottava-robotic-surgical-system", "https://www.medtechdive.com/news/JJ-submits-FDA-de-novo-Ottava-robot-general-surgery/808976/", "https://www.mddionline.com/robotics/j-j-files-de-novo-submission-of-ottava-surgical-robot"] }
+
+- id: sys-velys
+  type: platform
+  platformType: system
+  subtype: "Robotic-assisted orthopedic navigation system"
+  name: "VELYS Robotic-Assisted Solution"
+  company: co-jnj-medtech
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared January 19, 2021 for use with the ATTUNE Total Knee System in total knee arthroplasty (TKA); 510(k) clearance expanded June 7, 2024 to unicompartmental (partial) knee arthroplasty (UKA) for use with the SIGMA HP Unicondylar Knee System, using image-free, CT-free navigation for both indications."
+  mechanism: "Handheld, image-free robotic-assisted bone preparation and navigation system that uses intraoperative registration (no preoperative CT required) to guide implant sizing, positioning, and soft-tissue balancing during knee arthroplasty."
+  description: "Part of DePuy Synthes' (J&J MedTech) VELYS Digital Surgery portfolio of connected orthopedic technologies; cleared for use in over 20 markets with more than 55,000 procedures performed as of its 2024 UKA clearance."
+  links:
+    - label: "Product page"
+      url: "https://www.jnjmedtech.com/en-US/product/velys-robotic-assisted-solution"
+  timeline:
+    date: "2021-01-19"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of the VELYS Robotic-Assisted Solution for use with the ATTUNE Total Knee System in total knee arthroplasty"
+    source: "https://www.prnewswire.com/news-releases/depuy-synthes-receives-510k-fda-clearance-for-velys-robotic-assisted-solution-designed-for-use-with-the-attune-total-knee-system-301210276.html"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnj.com/media-center/press-releases/depuy-synthes-receives-510k-fda-clearance-of-the-velys-robotic-assisted-solution-for-use-in-unicompartmental-knee-arthroplasty-procedures", "https://www.jnjmedtech.com/en-US/news-events/depuy-synthes-receives-510k-fda-clearance-velys-robotic-assisted-solution-designed"] }
+
+- id: dig-polyphonic
+  type: platform
+  platformType: digital
+  subtype: "Surgical data & analytics platform"
+  name: "Polyphonic Digital Ecosystem"
+  company: co-jnj-medtech
+  usedIn: [area-general-surgery, area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "Not a regulated medical device requiring FDA clearance in its initial release; launched commercially to select hospitals starting with video, telepresence, and planning applications. Broader ecosystem (Polyphonic Studio for developers, Polyphonic Store) targeted general availability in 2025."
+  mechanism: "An open, secure digital ecosystem connecting surgical video capture, telepresence, and case-planning applications, intended to let surgical teams and third-party developers manage, tag, edit, and securely share de-identified surgical data and video across J&J MedTech and partner platforms."
+  description: "Announced June 20, 2024 as J&J MedTech's connected/digital surgery ecosystem, distinct from any single robotic system; intended to layer data, analytics, and collaboration tools across the company's surgical robotics and instrumentation portfolio (including OTTAVA, Monarch, and VELYS)."
+  links:
+    - label: "Product page"
+      url: "https://www.jnjmedtech.com/en-US/products/digital/polyphonic-digital-ecosystem/overview/"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-the-polyphonic-digital-ecosystem-for-a-more-connected-surgical-experience", "https://www.jnjmedtech.com/en-US/products/digital/polyphonic-digital-ecosystem/overview/"] }
+
+# ============================ STRUCTURAL HEART & VASCULAR ROBOTICS =========
+- id: sys-capstan-tmvr
+  type: platform
+  platformType: system
+  subtype: "Robotic transcatheter structural heart platform"
+  name: "Capstan TMVR System"
+  company: co-capstan-medical
+  usedIn: [area-structural-heart]
+  regulatoryStatus: investigational
+  regulatoryDetail: "Investigational only; in first-in-human early feasibility study (NCT06600191) as of 2025-2026. Company targets a pivotal trial start in 2026-2027 and potential FDA submission as soon as 2028."
+  mechanism: "A dedicated robotic platform advances and steers a transseptal delivery catheter under X-ray/ultrasound guidance, allowing 3-D adjustment, recollapse, and repositioning of a low-profile transcatheter mitral valve implant before final deployment for improved catheter stability and implant positioning versus manual delivery."
+  description: "Purpose-built robotic system (distinct from general-purpose surgical robots such as da Vinci) for robotically-delivered transcatheter mitral (and, per company roadmap, tricuspid) valve replacement in patients with significant mitral regurgitation who are not surgical candidates."
+  links:
+    - label: "Company technology overview"
+      url: "https://capstanmedical.com/"
+    - label: "First-in-human milestone announcement"
+      url: "https://www.prnewswire.com/news-releases/capstan-medical-achieves-milestone-worlds-first-robotic-catheter-mitral-valve-replacements-successfully-completed-302393977.html"
+  timeline:
+    date: "2025-02-24"
+    precision: day
+    dateBasis: trial-start
+    event: "First-in-human early feasibility study (Capstan Medical TMVR Study, NCT06600191) begins enrollment"
+    source: "https://trial.medpath.com/clinical-trial/9b8776f5c046bb62/nct06600191-capstan-medical-tmvr-first-in-human-evaluation"
+    notes: "Platform is pre-market/investigational; this date marks first-in-human study start, not a regulatory clearance."
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://capstanmedical.com/news/capstan-medical-achieves-milestone-worlds-first-robotic-catheter-mitral-valve-replacements-successfully-completed/", "https://www.massdevice.com/capstan-medical-first-in-human-robot-assisted-transcatheter-mitral-valve-replacement/", "https://citoday.com/news/capstan-medicals-robotic-assisted-tmvr-platform-successfully-used-in-fih-procedures"] }
+
+- id: sys-corpath-grx
+  type: platform
+  platformType: system
+  subtype: "Vascular robotic system"
+  name: "CorPath GRX"
+  company: co-siemens-healthineers-endovascular-robotics
+  usedIn: [area-vascular-endovascular]
+  regulatoryStatus: discontinued
+  regulatoryDetail: "FDA 510(k) cleared for PCI in 2016 and for peripheral vascular intervention (PVI) in 2018 (following the original CorPath 200's 2012 PCI clearance). Withdrawn from the cardiology/PCI and peripheral vascular market by Siemens Healthineers at the end of 2023 after adoption fell short of expectations; the underlying technology/business continues as an R&D effort redirected toward neurovascular robotics (see Siemens Healthineers x Stryker neurovascular partnership, announced September 2025)."
+  mechanism: "A radiation-shielded cockpit lets the interventionalist robotically manipulate guidewires, balloon/stent catheters, and (in the GRX generation) the guide catheter itself, with 1-mm precision advancement, from outside the sterile field/radiation zone."
+  description: "Second-generation vascular robotic system from Corindus (acquired by Siemens Healthineers in 2019, later branded Siemens Healthineers Endovascular Robotics), the most extensively studied vascular robotics platform for PCI and peripheral vascular intervention; also explored for remote/telerobotic ('telestenting') procedures. No longer commercially available for cardiology/PVI as of late 2023; included here as the reference vascular robotics platform for the field, with historical and current status both noted."
+  links:
+    - label: "Siemens Healthineers CorPath GRX white paper"
+      url: "https://cdn0.scrvt.com/39b415fb07de4d9656c7b516d8e2d907/1f7743c023b8e818/ca2dc0ff247d/SHS-CorPath-GRX-Precision-Stenting-White-Paper.pdf"
+    - label: "Discontinuation coverage (dotmed)"
+      url: "https://www.dotmed.com/news/story/60482"
+  timeline:
+    date: "2016-10-27"
+    precision: day
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of CorPath GRX for percutaneous coronary intervention (PCI)"
+    source: "https://citoday.com/news/fda-clears-the-next-generation-corindus-corpath-grx-vascular-robotic-system"
+    notes: "Peripheral vascular intervention (PVI) indication cleared separately on 2018-02-20. Platform withdrawn from cardiology/PVI market at end of 2023; see regulatoryDetail."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://citoday.com/news/fda-clears-the-next-generation-corindus-corpath-grx-vascular-robotic-system", "https://evtoday.com/news/fda-clears-corindus-corpath-grx-system-in-peripheral-vascular-interventions", "https://www.fiercebiotech.com/medtech/siemens-healthineers-profits-plummet-81-amid-exit-cardiology-robotics-slowed-covid-test", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11993876/"] }
+
+- id: dig-tavipilot
+  type: platform
+  platformType: digital
+  subtype: "AI-guided robotic/software platform for transcatheter valve implantation"
+  name: "TAVIPILOT / TAVIPILOT Soft"
+  company: co-carvolix
+  usedIn: [area-structural-heart]
+  regulatoryStatus: approved
+  regulatoryDetail: "TAVIPILOT Soft (the AI real-time intra-operative guidance software component) received FDA 510(k) clearance in July 2025 — the first FDA-cleared AI software for real-time intra-operative guidance of transcatheter heart valve implantation. The companion tele-operated robotic delivery component (TAVIPILOT robot) remains investigational and is being evaluated in the ROTAO 1 feasibility study."
+  mechanism: "AI-driven software tracks anatomical and instrument landmarks in real time from fluoroscopic imaging to guide precise positioning and implantation depth during transcatheter aortic valve implantation (TAVI/TAVR); paired with a tele-operated robotic module (TAVIPILOT) for remote manipulation of delivery-system components, aiming toward supervised-autonomy robotic TAVI."
+  description: "Developed by Caranx Medical (Nice/Paris, France, founded 2019), now part of Carvolix following Affluent Medical's January 2026 acquisition of Caranx Medical and Artedrone. First clinical use of TAVIPILOT Soft was in the SAITO-1A first-in-human study at Clinique Pasteur, Toulouse, in October 2025. A mitral analog, MITRAPILOT, is also under development by the same company."
+  links:
+    - label: "FDA clearance announcement"
+      url: "https://www.biospace.com/press-releases/caranx-medical-announces-fda-clearance-of-tavipilot-soft-the-worlds-first-ai-software-for-real-time-intra-operative-guidance-of-transcatheter-heart-valve-implantation"
+    - label: "Carvolix company site"
+      url: "https://www.carvolix.eu/"
+  timeline:
+    date: "2025-07-01"
+    precision: month
+    dateBasis: fda-clearance
+    event: "FDA 510(k) clearance of TAVIPILOT Soft AI guidance software for real-time intra-operative TAVI/TAVR guidance"
+    source: "https://www.medicaldevice-network.com/news/caranx-medical-ai-tavi-tavr-software-gains-fda-approval/"
+    notes: "Exact clearance day not verified from available sources; month/year per company and trade-press reporting of 'cleared by FDA...in July' 2025."
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.massdevice.com/caranx-first-clinical-use-autonomous-robot-tavi/", "https://www.biospace.com/press-releases/caranx-medical-announces-fda-clearance-of-tavipilot-soft-the-worlds-first-ai-software-for-real-time-intra-operative-guidance-of-transcatheter-heart-valve-implantation", "https://citoday.com/news/caranx-medicals-tavipilot-soft-used-in-first-clinical-cases", "https://www.carvolix.eu/"] }
+
+# ============================ ORTHOPEDIC & NEURO/SPINE ROBOTICS ============
+- id: sys-mako-total-knee
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "Mako Total Knee"
+  company: co-stryker
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared August 2015 for total knee arthroplasty; subsequent clearances have expanded implant and cementless (Triathlon Tritanium) options. Part of the broader Mako SmartRobotics platform (Mako 4 generation)."
+  mechanism: "Preoperative CT-based 3D bone model with intraoperative haptic-guided robotic-arm bone resection (AccuStop haptic technology) for planned implant placement."
+  description: "The highest-volume robotic-arm-assisted total knee arthroplasty system in the US; part of Stryker's multi-specialty Mako SmartRobotics platform used across hip, knee, and spine."
+  links:
+    - label: "Mako SmartRobotics overview"
+      url: "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html"
+  timeline:
+    date: "2015-08-06"
+    event: "FDA 510(k) clearance of Mako Total Knee application"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://investors.stryker.com/press-releases/news-details/2015/Stryker-Receives-FDA-Clearance-For-Mako-Total-Knee-Application/default.aspx"
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://investors.stryker.com/press-releases/news-details/2015/Stryker-Receives-FDA-Clearance-For-Mako-Total-Knee-Application/default.aspx", "https://www.stryker.com/us/en/about/news/2017/stryker-receives-fda-clearance-for-cementless-mako-total-knee-wi.html"] }
+
+- id: sys-mako-total-hip
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "Mako Total Hip"
+  company: co-stryker
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared for robotic-arm assisted total hip arthroplasty; expanded in 2024-2025 to include Mako Total Hip with Advanced Primary and Revision, a first-to-market robotic hip revision capability."
+  mechanism: "CT-based preoperative planning with robotic-arm assisted acetabular reaming and guided cup impaction (AccuStop haptic technology)."
+  description: "Robotic-arm assisted direct anterior and posterior total hip arthroplasty; extended to revision hip surgery with augment/screw planning in 2024-2025."
+  links:
+    - label: "Mako SmartRobotics overview"
+      url: "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html"
+  timeline:
+    date: "2015-01-01"
+    event: "FDA 510(k) clearance of Mako Total Hip application (approximate; exact day not verified)"
+    dateBasis: fda-clearance
+    precision: year
+    notes: "Mako Total Hip predates the 2015 Total Knee clearance in the Mako lineage but the exact original clearance date could not be independently verified in this research pass; year-level placeholder used pending confirmation."
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.surgicalroboticstechnology.com/news/stryker-launches-next-generation-of-mako-smartrobotics/", "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html"] }
+
+- id: sys-mako-partial-knee
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "Mako Partial Knee"
+  company: co-stryker
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared; the original Mako indication (predating Mako Total Knee) for unicompartmental/partial knee arthroplasty."
+  mechanism: "CT-based preoperative planning with haptically constrained robotic-arm bone resection and intraoperative dynamic soft-tissue balancing for unicompartmental knee arthroplasty."
+  description: "Robotic-arm assisted partial (unicompartmental/patellofemoral) knee arthroplasty; the original clinical application on which the Mako platform was commercialized before expansion to total knee and total hip."
+  links:
+    - label: "Mako Partial Knee clinical summary"
+      url: "https://www.stryker.com/content/dam/stryker/joint-replacement/systems/mako-system-overview/resources/Mako%20Partial%20Knee%20arthroplasty-%20clinical%20summary%20MAKPKA-CG-1_Rev-3_32050.pdf"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html"] }
+
+- id: sys-mako-spine
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "Mako Spine"
+  company: co-stryker
+  usedIn: [area-spine-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA cleared (K241517) for facilitating preparation and placement of pedicle screws in the non-cervical spine in adult and adolescent patients; part of the Mako 4 generation. Limited market release began with first cases in October 2024; full US commercial launch expected in second half of 2025."
+  mechanism: "Robotic-arm guided trajectory alignment for drilling, tapping, and pedicle screw placement, with AccuStop haptic technology providing tactile feedback to maintain alignment to the pre-planned trajectory."
+  description: "Stryker's entry into robotic-assisted spine surgery, extending the Mako SmartRobotics platform (best known for joint replacement) into pedicle screw placement for spinal fusion."
+  links:
+    - label: "Mako Spine product page"
+      url: "https://www.stryker.com/us/en/joint-replacement/systems/mako-spine.html"
+  timeline:
+    date: "2024-05-29"
+    event: "FDA 510(k) substantial equivalence determination for Mako Spine System"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241517.pdf"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241517.pdf", "https://www.beckersspine.com/robotics/61109-strykers-spine-robot-what-we-know-so-far.html"] }
+
+- id: sys-mako-rps
+  type: platform
+  platformType: system
+  subtype: "Handheld robotic system"
+  name: "Mako RPS"
+  company: co-stryker
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared August 2025 for the RPS console, saw, software, and related devices; cleared only for total knee arthroplasty. First clinical cases performed January 2026 as part of a limited release."
+  mechanism: "Handheld robotically-controlled sculpting/saw system distinct from the larger robotic-arm Mako SmartRobotics platform, forming Stryker's new 'Mako Handheld Robotics' product line."
+  description: "Stryker's newer handheld robotics platform (Robotic Power System) for total knee arthroplasty, positioned alongside the arm-based Mako SmartRobotics line as a more compact/portable robotic option."
+  links:
+    - label: "MedTech Dive: Stryker starts limited release of Mako RPS"
+      url: "https://www.medtechdive.com/news/stryker-starts-limited-release-of-mako-rps-handheld-knee-robot/811779/"
+  timeline:
+    date: "2025-08-01"
+    event: "FDA 510(k) clearance of Mako RPS console, saw, and software for total knee arthroplasty"
+    dateBasis: fda-clearance
+    precision: month
+    source: "https://www.medtechdive.com/news/stryker-starts-limited-release-of-mako-rps-handheld-knee-robot/811779/"
+    notes: "Exact clearance day not specified in available sources; month-level precision used."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medtechdive.com/news/stryker-starts-limited-release-of-mako-rps-handheld-knee-robot/811779/", "https://trial.medpath.com/news/stryker-launches-mako-rps-handheld-robotic-system-for-total-knee-replacement-surgery"] }
+
+- id: sys-rosa-knee
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "ROSA Knee System"
+  company: co-zimmer-biomet
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared January 2019 for total knee arthroplasty. An enhanced version, ROSA Knee with OptimiZe, received FDA 510(k) clearance in November 2025."
+  mechanism: "Image-based (CT) or imageless robotic-arm assisted planning and bone resection for total knee arthroplasty, with real-time soft-tissue balancing feedback."
+  description: "One of the highest-volume robotic-arm assisted TKA systems, competing directly with Mako Total Knee; approaching roughly 2,000 ROSA installations worldwide across knee, hip, and other applications."
+  links:
+    - label: "ROSA Robotics product page"
+      url: "https://www.zimmerbiomet.com/en/products-and-solutions/zb-edge/robotics.html"
+  timeline:
+    date: "2019-01-24"
+    event: "FDA 510(k) clearance of ROSA Knee System"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://orthospinenews.com/2019/01/25/zimmer-biomet-receives-fda-clearance-for-rosa-knee-system-for-robotically-assisted-surgeries/"
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://orthospinenews.com/2019/01/25/zimmer-biomet-receives-fda-clearance-for-rosa-knee-system-for-robotically-assisted-surgeries/", "https://www.prnewswire.com/news-releases/zimmer-biomet-receives-us-fda-clearance-for-enhanced-version-of-rosa-knee-robotic-technology-302615106.html"] }
+
+- id: sys-rosa-hip
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "ROSA Hip System"
+  company: co-zimmer-biomet
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared August 2021 for robotically-assisted direct anterior total hip arthroplasty."
+  mechanism: "Preoperative planning with robotic-arm assisted acetabular cup positioning for direct anterior approach total hip arthroplasty."
+  description: "Extends the ROSA Robotics portfolio into total hip arthroplasty via the direct anterior approach."
+  links:
+    - label: "ROSA Robotics product page"
+      url: "https://www.zimmerbiomet.com/en/products-and-solutions/zb-edge/robotics.html"
+  timeline:
+    date: "2021-08-18"
+    event: "FDA 510(k) clearance of ROSA Hip System for robotically-assisted direct anterior total hip arthroplasty"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://www.prnewswire.com/news-releases/zimmer-biomet-receives-fda-clearance-for-rosa-hip-system-for-robotically-assisted-direct-anterior-total-hip-arthroplasty-301357495.html"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.prnewswire.com/news-releases/zimmer-biomet-receives-fda-clearance-for-rosa-hip-system-for-robotically-assisted-direct-anterior-total-hip-arthroplasty-301357495.html"] }
+
+- id: sys-rosa-shoulder
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "ROSA Shoulder System"
+  company: co-zimmer-biomet
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared February 22, 2024, as the world's first robotic assistant for shoulder replacement surgery. An advanced version adding robotically-assisted glenoid reaming and humeral resection subsequently cleared."
+  mechanism: "Preoperative planning with robotic-arm assistance for glenoid and humeral preparation in shoulder arthroplasty."
+  description: "The world's first robotic system cleared specifically for shoulder replacement surgery, extending the ROSA portfolio beyond knee and hip."
+  links:
+    - label: "ROSA Shoulder System FDA clearance announcement"
+      url: "https://www.prnewswire.com/news-releases/zimmer-biomet-receives-fda-clearance-for-rosa-shoulder-system--the-worlds-first-robotic-assistant-for-shoulder-replacement-surgery-302068211.html"
+  timeline:
+    date: "2024-02-22"
+    event: "FDA 510(k) clearance of ROSA Shoulder System, the first robotic assistant for shoulder replacement surgery"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://www.prnewswire.com/news-releases/zimmer-biomet-receives-fda-clearance-for-rosa-shoulder-system--the-worlds-first-robotic-assistant-for-shoulder-replacement-surgery-302068211.html"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.prnewswire.com/news-releases/zimmer-biomet-receives-fda-clearance-for-rosa-shoulder-system--the-worlds-first-robotic-assistant-for-shoulder-replacement-surgery-302068211.html", "https://www.odtmag.com/breaking-news/zimmer-biomet-wins-fda-nod-for-updated-rosa-robotic-shoulder-system/"] }
+
+- id: sys-rosa-brain
+  type: platform
+  platformType: system
+  subtype: "Stereotactic neurosurgical robot"
+  name: "ROSA ONE Brain"
+  company: co-zimmer-biomet
+  usedIn: [area-neurosurgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "Cleared for neurosurgical use in the US, Europe, and Canada; originated from Medtech SAS technology (ROSA Brain launched 2007), acquired by Zimmer Biomet in 2016-2017."
+  mechanism: "6-degree-of-freedom robotic arm providing frame-based or frameless stereotactic guidance for trajectory planning and instrument/electrode placement in cranial neurosurgery."
+  description: "Robotic stereotactic assistance for minimally invasive cranial neurosurgery, including stereo-EEG (sEEG) electrode implantation, deep brain stimulation (DBS) lead placement, and biopsy; one of the most widely installed neurosurgical robots globally (approaching 2,000 ROSA installations across the full ROSA portfolio)."
+  links:
+    - label: "ROSA ONE Brain product page"
+      url: "https://www.zimmerbiomet.com/en/products-and-solutions/zb-edge/robotics/rosa-brain.html"
+  timeline:
+    date: "2007-01-01"
+    event: "Original launch of ROSA Brain robotic neurosurgery system (as Medtech SAS product, prior to Zimmer Biomet's 2016-2017 acquisition)"
+    dateBasis: availability-announcement
+    precision: year
+    notes: "Predates Zimmer Biomet ownership; exact original US FDA clearance date for the Medtech-era ROSA Brain not independently verified in this research pass. Zimmer Biomet acquired majority ownership of Medtech in 2016-2017."
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.zimmerbiomet.com/en/products-and-solutions/zb-edge/robotics/rosa-brain.html", "https://en.wikipedia.org/wiki/Zimmer_Biomet_Robotics", "https://www.mddionline.com/robotics/zimmer-biomet-joins-surgical-robotics-race"] }
+
+- id: sys-cori
+  type: platform
+  platformType: system
+  subtype: "Handheld robotic system"
+  name: "CORI Surgical System"
+  company: co-smith-nephew
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared February 2020 for total and unicompartmental knee arthroplasty; in 2022 became the first orthopedic robotics platform to receive FDA 510(k) clearance for a revision knee indication."
+  mechanism: "Compact handheld robotic sculpting system using image-free smart mapping (RI.KNEE Robotics software) to characterize bone and cartilage in real time and guide burring/resection to plan, without requiring a preoperative CT scan."
+  description: "A compact, portable handheld robotics platform (successor to the NAVIO system) designed for total and unicompartmental knee arthroplasty, well suited to outpatient and ambulatory surgery center settings; the first platform cleared for a robotic revision knee indication."
+  links:
+    - label: "CORI Handheld Robotics product page"
+      url: "https://www.smith-nephew.com/en/health-care-professionals/products/orthopaedics/cori"
+  timeline:
+    date: "2020-02-01"
+    event: "FDA 510(k) clearance of CORI Surgical System"
+    dateBasis: fda-clearance
+    precision: month
+    source: "https://www.medicaldevice-network.com/projects/smith-nephew-cori-surgical-system/"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medicaldevice-network.com/projects/smith-nephew-cori-surgical-system/", "https://www.smith-nephew.com/en/news/2022/09/26/20220926-sn-first-to-market-with-revision-knee-indication-on-robotics-platform"] }
+
+- id: sys-excelsius-gps
+  type: platform
+  platformType: system
+  subtype: "Robotic navigation platform"
+  name: "ExcelsiusGPS"
+  company: co-globus-medical
+  usedIn: [area-spine-surgery, area-neurosurgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared August 2017 as a robotic guidance and navigation system for spine and cranial procedures, compatible with preoperative CT, intraoperative CT, and intraoperative fluoroscopy imaging."
+  mechanism: "Rigid robotic arm combined with real-time navigation for trajectory alignment and guidance in placing pedicle screws, interbody implants, and cranial instruments."
+  description: "A comprehensive, imaging-agnostic robotic navigation platform for spine and cranial procedures; one of the most widely studied spine robotics systems with a large published accuracy literature. Complemented by the Excelsius3D intraoperative imaging system and the ExcelsiusHub navigation system (launched November 2024)."
+  links:
+    - label: "ExcelsiusGPS product page"
+      url: "https://www.globusmedical.com/musculoskeletal-solutions/excelsiustechnology/excelsiusgps/"
+  timeline:
+    date: "2017-08-17"
+    event: "FDA 510(k) clearance of ExcelsiusGPS robotic guidance and navigation system"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://www.globenewswire.com/news-release/2017/08/17/1087124/0/en/Globus-Medical-Announces-FDA-510-k-Clearance-for-Excelsius-GPS.html"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globenewswire.com/news-release/2017/08/17/1087124/0/en/Globus-Medical-Announces-FDA-510-k-Clearance-for-Excelsius-GPS.html", "https://www.globusmedical.com/musculoskeletal-solutions/excelsiustechnology/excelsiusgps/"] }
+
+- id: sys-excelsius3d
+  type: platform
+  platformType: system
+  subtype: "Intraoperative imaging system"
+  name: "Excelsius3D"
+  company: co-globus-medical
+  usedIn: [area-spine-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA cleared intraoperative 3D imaging system designed to pair with ExcelsiusGPS robotic navigation for a combined imaging + robotic-navigation workflow."
+  mechanism: "Intraoperative 3D imaging (mobile CT-like image acquisition) integrated with the ExcelsiusGPS robotic navigation platform to support real-time image-guided screw and implant placement."
+  description: "Globus Medical's intraoperative imaging companion to ExcelsiusGPS, intended to improve implant placement accuracy, lower radiation exposure, and shorten operative time by combining imaging and robotic navigation in a single intraoperative workflow."
+  links:
+    - label: "Globus Medical Excelsius3D announcement"
+      url: "https://www.surgicalroboticstechnology.com/news/globus-medical-announces-first-surgeries-using-excelsius3d-intraoperative-3d-imaging-system/"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.surgicalroboticstechnology.com/news/globus-medical-announces-first-surgeries-using-excelsius3d-intraoperative-3d-imaging-system/", "https://www.globusmedical.com/musculoskeletal-solutions/excelsiustechnology/excelsiusgps/"] }
+
+- id: sys-tsolution-one
+  type: platform
+  platformType: system
+  subtype: "Active robotic system"
+  name: "TSolution One"
+  company: co-think-surgical
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared for total hip arthroplasty in 2014; first-generation total knee application cleared October 2019, with a second-generation active robot subsequently cleared (November 2020)."
+  mechanism: "Fully active (autonomous, CT-based) robotic system that performs automated bone milling/preparation to a preoperative surgical plan, in contrast to haptically-constrained (surgeon-guided) robotic-arm systems."
+  description: "One of the few 'active' (as opposed to haptic/passive) orthopedic robots on the market, offering fully automated bone preparation for total hip and total knee arthroplasty with a choice of compatible implant systems."
+  links:
+    - label: "THINK Surgical TSolution One overview"
+      url: "https://thinksurgical.com"
+  timeline:
+    date: "2019-10-01"
+    event: "FDA 510(k) clearance of TSolution One Total Knee Application (first generation)"
+    dateBasis: fda-clearance
+    precision: month
+    source: "https://ryortho.com/breaking/fda-clears-think-surgicals-robotic-system-for-tka/"
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://ryortho.com/breaking/fda-clears-think-surgicals-robotic-system-for-tka/", "https://www.prnewswire.com/news-releases/think-surgical-receives-fda-clearance-of-second-generation-active-robot-301177951.html", "https://www.prnewswire.com/news-releases/think-surgical-brings-precision-and-accuracy-to-total-hip-replacement-with-fda-clearance-for-the-tsolution-one-surgical-system-300005747.html"] }
+
+- id: sys-tmini
+  type: platform
+  platformType: system
+  subtype: "Handheld robotic system"
+  name: "TMINI Miniature Robotic System"
+  company: co-think-surgical
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared April 2023 for use with a single implant manufacturer's total knee system; expanded via a special 510(k) clearance in October 2023 for use with additional implants."
+  mechanism: "CT-based 3D surgical planning paired with a wireless handheld robotic handpiece that automatically compensates for surgeon hand movement to place bone pins along defined planes; cutting guides are then connected to the pins for accurate bone resection."
+  description: "THINK Surgical's smaller-footprint, portable handheld robotics platform for total knee arthroplasty, positioned as a lower cost-of-ownership alternative to larger robotic-arm systems."
+  links:
+    - label: "THINK Surgical TMINI clearance announcement"
+      url: "https://thinksurgical.com/think-surgical-receives-fda-510k-clearance-for-tmini-miniature-robotic-system-tmini-1-1/"
+  timeline:
+    date: "2023-04-01"
+    event: "FDA 510(k) clearance of TMINI Miniature Robotic System for total knee arthroplasty"
+    dateBasis: fda-clearance
+    precision: month
+    source: "https://www.surgicalroboticstechnology.com/news/think-surgicals-tmini-miniature-robotic-system-receives-fda-510k-clearance-for-use-with-implants/"
+    notes: "Exact clearance day not specified in available sources; month-level precision used."
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.surgicalroboticstechnology.com/news/think-surgicals-tmini-miniature-robotic-system-receives-fda-510k-clearance-for-use-with-implants/", "https://www.prnewswire.com/news-releases/think-surgicals-tmini-system-receives-fda-special-510k-clearance-for-use-with-additional-implants-301963819.html"] }
+
+- id: sys-cirq
+  type: platform
+  platformType: system
+  subtype: "Robotic alignment arm"
+  name: "Cirq Robotic Alignment"
+  company: co-brainlab
+  usedIn: [area-spine-surgery, area-neurosurgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared February 22, 2021, for spinal applications, used in conjunction with Brainlab surgical navigation."
+  mechanism: "Lightweight (approx. 22 lb) robotic arm that mounts directly to the OR table rail and, working with Brainlab navigation, aligns a working channel to a preplanned trajectory for drilling and pedicle screw placement; vendor/hardware-agnostic with any spinal instrumentation."
+  description: "A compact, table-mounted robotic alignment arm (rather than a floor-mounted robotic system) for navigated pedicle screw placement in spine surgery, also used for cranial trajectory alignment; designed to integrate with Brainlab's broader navigation ecosystem including the Loop-X mobile imaging robot."
+  links:
+    - label: "Brainlab Cirq FDA clearance announcement"
+      url: "https://www.brainlab.com/press-releases-landingpage/brainlab-loop-x-mobile-imaging-robot-and-cirq-robotic-alignment-module-for-spine-receive-fda-clearance/"
+  timeline:
+    date: "2021-02-22"
+    event: "FDA 510(k) clearance of Cirq Robotic Alignment module for spinal applications"
+    dateBasis: fda-clearance
+    precision: day
+    source: "https://www.businesswire.com/news/home/20210222005252/en/Brainlab-Loop-X-Mobile-Imaging-Robot-and-Cirq-Robotic-Alignment-Module-for-Spine-Both-Receive-FDA-clearance"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.businesswire.com/news/home/20210222005252/en/Brainlab-Loop-X-Mobile-Imaging-Robot-and-Cirq-Robotic-Alignment-Module-for-Spine-Both-Receive-FDA-clearance", "https://www.therobotreport.com/brainlab-fda-clearance-2-healthcare-robots/"] }
+
+- id: sys-neuromate
+  type: platform
+  platformType: system
+  subtype: "Stereotactic neurosurgical robot"
+  name: "neuromate"
+  company: co-renishaw
+  usedIn: [area-neurosurgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA cleared (Class II device in the US) for stereotactic neurosurgery; the frameless Gen II version and, subsequently, the Gen III robot paired with neuroinspire planning software received specific FDA clearances."
+  mechanism: "Stereotactic robotic arm usable in frame-based or frameless mode (via the Neurolocate registration module) to provide precise trajectory guidance for electrode and instrument placement."
+  description: "One of the longest-established stereotactic neurosurgical robots on the market, used for deep brain stimulation (DBS) lead placement, stereo-EEG (sEEG) electrode implantation, biopsy, and other functional neurosurgery applications; the first US installation supported the first DBS procedure performed with the system at Ohio State University Wexner Medical Center."
+  links:
+    - label: "Renishaw neuromate product page"
+      url: "https://www.renishaw.com/en/neuromate-robotic-system-for-stereotactic-neurosurgery--10712"
+  timeline:
+    date: "2011-01-01"
+    event: "FDA clearance of neuromate frameless Gen II stereotactic robotic system (approximate year; exact date not verified)"
+    dateBasis: fda-clearance
+    precision: year
+    notes: "Renishaw has held FDA clearance for neuromate for many years across multiple hardware/software generations (frameless Gen II, Gen III with neuroinspire); the exact original US clearance date could not be pinned down precisely in this research pass, so a year-level placeholder is used. Verify against FDA 510(k) database before promoting to curated."
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.renishaw.com/en/25654.aspx", "https://www.renishaw.com/en/neuromate-robotic-system-for-stereotactic-neurosurgery--10712"] }
+
+# ============================ GENERAL/SOFT-TISSUE SURGERY CHALLENGERS ======
+- id: sys-hugo-ras
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "Hugo RAS System"
+  company: co-medtronic
+  usedIn: [area-urology, area-gynecology, area-general-surgery, area-colorectal-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared December 2025 for urologic surgical procedures (prostatectomy, nephrectomy, cystectomy) based on the Expand URO IDE study; CE-marked and commercially available outside the US since 2021 for urologic and gynecologic procedures; 510(k) filings for general surgery (incl. hernia repair) and gynecology submitted to FDA in June 2026 and pending."
+  mechanism: "Modular multiport robotic-assisted surgery system with independent, mobile arm carts, open-console 3D visualization, and wristed instrumentation; designed for flexible OR integration across specialties."
+  description: "Medtronic's soft-tissue robotic-assisted surgery platform, used in tens of thousands of procedures across more than 30 countries; the Hugo brand covers urology, gynecology, and general-surgery applications with a phased worldwide and US regulatory rollout."
+  links:
+    - label: "Hugo RAS System product page"
+      url: "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical/soft-tissue-robotic-assisted-surgery/hugo-ras-system.html"
+  timeline: { date: "2025-12-01", event: "FDA 510(k) clearance for urologic surgical procedures", dateBasis: fda-clearance, precision: month, source: "https://www.urologytimes.com/view/fda-grants-clearance-to-hugo-robotic-assisted-surgery-system-for-urologic-procedures" }
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://news.medtronic.com/2026-06-03-Medtronic-submits-510-k-filings-to-expand-Hugo-TM-robotic-assisted-surgery-system-into-general-and-gynecologic-specialties-in-the-United-States", "https://www.urologytimes.com/view/fda-grants-clearance-to-hugo-robotic-assisted-surgery-system-for-urologic-procedures", "https://news.medtronic.com/2025-04-26-Medtronic-Expand-URO-U-S-clinical-trial-meets-safety-and-effectiveness-primary-endpoints-for-Hugo-TM-robotic-assisted-surgery-system"] }
+
+- id: sys-mazor-x-stealth-edition
+  type: platform
+  platformType: system
+  subtype: "Spine robotic guidance system"
+  name: "Mazor X Stealth Edition"
+  company: co-medtronic
+  usedIn: [area-spine-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared November 2018; combines Medtronic's Mazor X robotic guidance arm with StealthStation surgical navigation software."
+  mechanism: "Preoperative CT-based surgical planning combined with an intraoperative robotic guidance arm and integrated StealthStation navigation for guided pedicle screw placement and spinal implant delivery."
+  description: "Robotic-assisted spine surgery platform formed by integrating Mazor Robotics' Mazor X (acquired by Medtronic in December 2018) with Medtronic's StealthStation navigation software; used for single-level degenerative disease, deformity correction, lateral access, and cervical procedures."
+  links:
+    - label: "Mazor X Stealth Edition product page"
+      url: "https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/surgical-navigation-systems/stealth-autoguide.html"
+  timeline: { date: "2018-11-01", event: "FDA 510(k) clearance for the Mazor X Stealth Edition robotic guidance system", dateBasis: fda-clearance, precision: month, source: "https://www.therobotreport.com/mazor-x-stealth-spinal-us/" }
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.therobotreport.com/mazor-x-stealth-spinal-us/", "https://thespinemarketgroup.com/mazor-x-stealth-edition-robotic-guidance-system/"] }
+
+- id: dig-touch-surgery-ecosystem
+  type: platform
+  platformType: digital
+  subtype: "Surgical data & analytics platform"
+  name: "Touch Surgery Ecosystem"
+  company: co-medtronic
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology]
+  regulatoryStatus: approved
+  regulatoryDetail: "Commercially available digital/software ecosystem (video management, simulation, case management, live streaming, and AI-driven performance analytics); not a regulated therapeutic device in the same sense as a robotic system, marketed as a software service across laparoscopic and robotic-assisted procedures."
+  mechanism: "Cloud-based surgical video capture, AI-driven workflow/instrument/anatomy detection analytics ('Performance Insights'), simulation training modules, and real-time secure live streaming ('Live Stream') from the OR."
+  description: "Medtronic's digital surgery ecosystem spanning surgical video, simulation, case management, live streaming, and AI-powered post-operative performance analytics, applied across laparoscopic and robotic-assisted procedures including those performed with Hugo RAS."
+  links:
+    - label: "Touch Surgery Ecosystem product page"
+      url: "https://www.medtronic.com/en-us/healthcare-professionals/specialties/touch-surgery.html"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medtronic.com/en-us/healthcare-professionals/specialties/touch-surgery/ecosystem.html", "https://news.medtronic.com/Medtronic-sets-new-standard-with-Live-Stream-technology-and-new-AI-analysis-for-laparoscopic-and-robotic-assisted-procedures"] }
+
+- id: sys-versius
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "Versius Surgical System"
+  company: co-cmr-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-gynecology, area-urology]
+  regulatoryStatus: approved
+  regulatoryDetail: "CE-marked in Europe since March 2019 (later expanded to pediatric indications); FDA De Novo marketing authorization granted October 2024 for adult cholecystectomy, the first multiport soft-tissue general-surgery robotic system to receive FDA marketing authorization; successor Versius Plus received FDA 510(k) clearance for cholecystectomy in 2026 with a gynecology indication submitted in April 2026."
+  mechanism: "Modular, portable, bedside-mounted individual robotic arms (rather than a single fixed cart), 3D HD vision, and fully wristed instruments, allowing surgeons to use only the number of arms needed per procedure."
+  description: "CMR Surgical's soft-tissue multiport robotic system, the second most utilized surgical robotic platform globally by procedure volume (over 40,000 procedures across Europe, Latin America, Asia, the Middle East, and Africa), now commercializing in the United States via its next-generation Versius Plus."
+  links:
+    - label: "Versius Surgical System product page"
+      url: "https://cmrsurgical.com/versius"
+  timeline: { date: "2019-03-01", event: "First CE mark for the Versius Surgical System", dateBasis: ce-mark, precision: month, source: "https://www.massdevice.com/fda-clears-versius-surgical-robot-cmr/" }
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://us.cmrsurgical.com/news/cmr-surgical-secures-510k-clearance-of-its-versius-plus-robotic-surgical-system", "https://www.globenewswire.com/news-release/2024/10/15/2963054/0/en/CMR-Surgical-receives-U-S-FDA-Marketing-Authorization-for-next-generation-Versius-Surgical-System.html", "https://www.globenewswire.com/news-release/2026/04/29/3283674/0/en/cmr-surgical-submits-510-k-application-to-u-s-fda-to-expand-versius-plus-into-gynecology.html"] }
+
+- id: sys-senhance
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "Senhance Surgical System"
+  company: co-asensus-surgical
+  usedIn: [area-colorectal-surgery, area-gynecology, area-general-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared October 2017 for gynecologic and colorectal procedures (based on substantial equivalence to the da Vinci Si); expanded FDA 510(k) clearance May 2018 for inguinal hernia repair and cholecystectomy; also cleared for pediatric indications. Now owned by KARL STORZ following its 2024 acquisition of Asensus Surgical."
+  mechanism: "Multiport robotic system using individually mounted reusable robotic arms, reusable (non-disposable) instruments, digital laparoscopic camera control with eye-tracking, and haptic feedback to the surgeon console."
+  description: "One of the earliest FDA-cleared multiport soft-tissue robotic systems to compete with da Vinci; distinguished by haptic feedback and reusable instrumentation. Ownership transferred to KARL STORZ in August 2024, which plans to integrate the platform into its broader endoscopy and surgical portfolio."
+  links:
+    - label: "Senhance Surgical System (Asensus)"
+      url: "https://www.asensus.com/senhance-surgical-system"
+  timeline: { date: "2017-10-13", event: "FDA 510(k) clearance for gynecologic and colorectal laparoscopic surgery", dateBasis: fda-clearance, precision: day, source: "https://www.fda.gov/news-events/press-announcements/fda-clears-new-robotically-assisted-surgical-device-adult-patients" }
+  pulse: 4
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.fda.gov/news-events/press-announcements/fda-clears-new-robotically-assisted-surgical-device-adult-patients", "https://www.businesswire.com/news/home/20180529005361/en/TransEnterix-Announces-FDA-Clearance-for-Expanded-Indications-for-Senhance-Surgical-System", "https://www.therobotreport.com/karl-storz-closes-acquisition-of-asensus-surgical/"] }
+
+- id: dig-senhance-performance-guided-surgery
+  type: platform
+  platformType: digital
+  subtype: "Surgical data & analytics platform"
+  name: "Intelligent Surgical Unit / Performance-Guided Surgery"
+  company: co-asensus-surgical
+  usedIn: [area-colorectal-surgery, area-gynecology, area-general-surgery]
+  regulatoryStatus: investigational
+  regulatoryDetail: "Machine-vision digital augmentation technology developed for the Senhance ecosystem to provide intraoperative measurement, tissue-based camera control, and surgical guidance; incorporated into Asensus's now-discontinued next-generation Luna hardware program. Status of continued development under KARL STORZ ownership is unconfirmed."
+  mechanism: "Machine-vision and augmented-intelligence software (the 'Intelligent Surgical Unit', ISU) intended to provide real-time surgical measurement, tissue tracking, and eye-sensing camera control layered on Senhance's digital laparoscopy platform."
+  description: "Asensus Surgical's Performance-Guided Surgery concept applies computer vision and machine-learning augmentation to laparoscopic/robotic procedures; acquired by KARL STORZ in 2024 along with the Senhance platform, with the related Luna hardware program subsequently discontinued."
+  links:
+    - label: "Asensus Surgical technology overview"
+      url: "https://www.asensus.com"
+  pulse: 3
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.therobotreport.com/karl-storz-closes-acquisition-of-asensus-surgical/", "https://www.massdevice.com/karl-storz-realigns-asensus-luna-senhance/"], notes: "Post-acquisition roadmap for ISU/Performance-Guided Surgery under KARL STORZ is unclear as of mid-2026; verify before promoting to curated." }
+
+- id: sys-dexter
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "Dexter Surgical Robotic System"
+  company: co-distalmotion
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-gynecology, area-urology]
+  regulatoryStatus: approved
+  regulatoryDetail: "CE-marked in Europe since December 2020; FDA De Novo clearance for inguinal hernia repair Q4 2024 (first US clearance); subsequent FDA 510(k) clearances for cholecystectomy (2025), hysterectomy, and further gynecologic indications (sacrocolpopexy, sacrocervicopexy, sacrohysteropexy, endometriosis resection) through 2025-2026."
+  mechanism: "Hybrid laparoscopic-robotic system with fully wristed, single-use robotic instruments and a small mobile footprint that integrates into existing operating rooms without structural modification, distinguishing it from fixed-cart multiport systems."
+  description: "Swiss-developed compact soft-tissue surgical robot used in more than 2,000 procedures across 30-plus procedure types spanning general, gynecological, colorectal, and urological surgery; notable for its small footprint and rapid post-2024 US indication expansion."
+  links:
+    - label: "Dexter Surgical Robotic System product page"
+      url: "https://www.distalmotion.com/dexter"
+  timeline: { date: "2020-12-29", event: "European CE mark for the Dexter surgical robotic system", dateBasis: ce-mark, precision: day, source: "https://www.therobotreport.com/distalmotion-dexter-surgical-robot-receives-european-ce-mark/" }
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.therobotreport.com/distalmotion-dexter-surgical-robot-receives-european-ce-mark/", "https://www.distalmotion.com/news/distalmotion_secures_third_fda_clearance_for_dexter_with_hysterectomy", "https://www.massdevice.com/distalmotion-fda-nod-gallbladder-removal-surgical-robot/"] }
+
+- id: sys-anovo
+  type: platform
+  platformType: system
+  subtype: "Single-port robotic system"
+  name: "Anovo Robotic Surgical Platform"
+  company: co-momentis-surgical
+  usedIn: [area-gynecology, area-general-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA De Novo marketing authorization for single-site, natural-orifice laparoscopic-assisted transvaginal benign surgical procedures including benign hysterectomy; FDA 510(k) clearance October 15, 2024 for single-site abdominal-access ventral hernia repair; second-generation Anovo platform (haptic feedback, dual-mode articulation) FDA 510(k) cleared November 11, 2024."
+  mechanism: "Single-port robotic system with miniature, humanoid-shaped articulating arms deployed through a single small incision or natural orifice, offering wristed dexterity in a compact multi-arm single-access design; second generation adds haptic feedback and dual-mode (retroflexion/anteflexion) articulation."
+  description: "Formerly branded around the 'Sina' system during early development at Memic Innovative Surgery (now Momentis Surgical); a single-port platform initially focused on transvaginal benign gynecologic surgery and since expanded into general-surgery hernia repair."
+  links:
+    - label: "Anovo Surgical System (Momentis Surgical)"
+      url: "https://www.momentissurgical.com/anovo-surgical-system/"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.prnewswire.com/news-releases/momentis-surgical-expands-to-general-surgery-market-with-fda-510k-clearance-for-its-anovo-robotic-system-302276217.html", "https://www.prnewswire.com/news-releases/momentis-surgical-receives-fda-510k-clearance-for-second-generation-anovo-robotic-platform-introducing-haptic-feedback-and-dual-mode-articulation-302301074.html"] }
+
+- id: sys-maestro
+  type: platform
+  platformType: system
+  subtype: "Cooperative/collaborative robotic system"
+  name: "Maestro System"
+  company: co-moon-surgical
+  usedIn: [area-general-surgery, area-colorectal-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared for the commercial Maestro Robotic Surgery System (following an earlier 510(k) clearance for a limited version used in its first-in-human study); further FDA 510(k) clearances obtained in 2025 for platform connectivity (Maestro Insights) and a Predetermined Change Control Plan enabling AI-powered ScoPilot updates."
+  mechanism: "Table-mounted cooperative robotic assistant adding two flexible robotic arms to hold laparoscopic camera and instruments steady during conventional laparoscopic surgery, designed to augment rather than replace standard laparoscopic technique; includes AI-powered ScoPilot camera-control and Maestro Insights cloud connectivity."
+  description: "A 'collaborative' surgical robotics platform (distinct from console-based systems) intended to bridge conventional laparoscopy and full robotic-assisted surgery; first-in-human study of 50 procedures performed in Brussels, with commercial US deployment underway at sites including Lee Health's Gulf Coast Medical Center."
+  links:
+    - label: "Maestro System product page"
+      url: "https://moonsurgical.com/maestro"
+  timeline: { date: "2023-01-01", event: "First FDA 510(k) clearance enabling first-in-human study of the Maestro system", dateBasis: fda-clearance, precision: year, source: "https://www.fiercebiotech.com/medtech/moon-surgical-sets-robotic-assistant-launch-fda-clearance-first-human-study", notes: "Exact clearance month not verified from available sources; year-level precision used." }
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.massdevice.com/moon-surgical-wins-two-fda-clearances-for-maestro-surgical-robot/", "https://www.surgicalroboticstechnology.com/news/moon-surgical-receives-fda-clearance-for-maestro-connectivity-along-with-a-predetermined-change-control-plan-for-its-ai-powered-scopilot/", "https://sofinnovapartners.com/news/moon-surgical-launches-maestro-tm-platform-at-lee-health"] }
+
+- id: sys-vicarious-surgical-system
+  type: platform
+  platformType: system
+  subtype: "Single-port robotic system"
+  name: "Vicarious Surgical System"
+  company: co-vicarious-surgical
+  usedIn: [area-general-surgery]
+  regulatoryStatus: investigational
+  regulatoryDetail: "Pre-commercial; not yet FDA cleared or CE marked. Holds FDA Breakthrough Device Designation. Company completed an animal-lab study in December 2025 and is targeting a system design freeze by end of 2026 ahead of a planned FDA IDE/510(k) submission."
+  mechanism: "Single-port platform combining a virtual-reality surgeon interface with miniaturized, human-like articulating robotic arms designed to enter the body through a single small incision and replicate a surgeon's arm movements inside the abdominal cavity."
+  description: "Publicly traded (NYSE: RBOT) development-stage company; the Vicarious Surgical System aims to combine single-incision access with VR-based immersive visualization and human-scale dexterity. Development timeline has experienced repeated delays, with commercial launch not expected before 2027 at the earliest."
+  links:
+    - label: "Vicarious Surgical System overview"
+      url: "https://www.vicarioussurgical.com/technology"
+  pulse: 7
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.medtechdive.com/news/vicarious-surgical-robot-gets-fda-breakthrough-status/568508/", "https://www.massdevice.com/vicarious-surgical-robot-timeline-delay-q3-2025/", "https://www.massdevice.com/vicarious-surgical-moves-toward-design-freeze/"] }
+
+- id: sys-mira
+  type: platform
+  platformType: system
+  subtype: "Single-port robotic system"
+  name: "MIRA (Miniaturized In vivo Robotic Assistant)"
+  company: co-virtual-incision
+  usedIn: [area-colorectal-surgery, area-general-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA De Novo marketing authorization granted February 2024 for use in colectomy procedures (removal of parts of the colon), based on a US IDE clinical study of 30 patients across three sites (NCT04703829)."
+  mechanism: "A ~2-pound, single-port miniaturized robotic-assisted surgery device (mRASD) with an integrated camera and two small robotic arms that are placed entirely inside the patient's abdomen through one incision at the navel, controlled remotely by a surgeon at a console."
+  description: "The world's first miniaturized robotic-assisted surgery device to receive FDA marketing authorization; distinguished by its small form factor relative to conventional cart-based robotic systems. A modified variant, spaceMIRA, was flown to the International Space Station in 2024 as a NASA-supported remote-telesurgery technology demonstration performed by a surgeon on Earth."
+  links:
+    - label: "MIRA product page"
+      url: "https://virtualincision.com/mira/"
+  timeline: { date: "2024-02-01", event: "FDA De Novo marketing authorization for colectomy procedures", dateBasis: fda-clearance, precision: month, source: "https://www.fiercebiotech.com/medtech/virtual-incision-pinches-de-novo-clearance-its-mira-miniaturized-surgical-robot" }
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.fiercebiotech.com/medtech/virtual-incision-pinches-de-novo-clearance-its-mira-miniaturized-surgical-robot", "https://virtualincision.com/virtual-incision-announces-publication-of-data-from-its-u-s-investigational-device-exemption-study-in-the-clinical-journal-diseases-of-colon-and-rectum/", "https://www.unmc.edu/newsroom/2024/02/26/virtual-incision-robotics-tested-aboard-iss/"] }
+
+- id: sys-hinotori
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "hinotori Surgical Robot System"
+  company: co-medicaroid
+  usedIn: [area-urology, area-gynecology, area-general-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "Japanese PMDA regulatory approval granted August 8, 2020 (initially for urological surgery), with insurance reimbursement following in September 2020; subsequently expanded to gynecologic and general/hepatobiliary surgical indications in Japan; began first overseas clinical placement/use in 2024. Not FDA-cleared or CE-marked as of mid-2026."
+  mechanism: "Multiport robotic-assisted surgery system with eight-axis robotic arms, software-based trocar calibration, and a surgeon console, designed and manufactured domestically in Japan."
+  description: "The first surgical robot system developed and manufactured in Japan, produced by Medicaroid (a Sysmex/Kawasaki Heavy Industries joint venture); commercially used in Japan since 2020 across urologic, gynecologic, and general-surgery procedures, with early comparative studies showing non-inferiority to the da Vinci system, and its first overseas clinical introduction announced in November 2024."
+  links:
+    - label: "hinotori Surgical Robot System (Medicaroid)"
+      url: "https://www.medicaroid.com/en/product/"
+  timeline: { date: "2020-08-08", event: "Japanese PMDA regulatory approval for the hinotori Surgical Robot System", dateBasis: other-regulatory-approval, precision: day, source: "https://www.sysmex-europe.com/company/news-and-events/news-listings/news-details/medicaroid-receives-japanese-regulatory-approval-for-the-hinotori-tm-surgical-robot-system-the-first-made-in-japan-robotic-assisted-surgery-system/" }
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.sysmex-europe.com/company/news-and-events/news-listings/news-details/medicaroid-receives-japanese-regulatory-approval-for-the-hinotori-tm-surgical-robot-system-the-first-made-in-japan-robotic-assisted-surgery-system/", "https://www.sysmex.co.jp/en/news/2024/241106.html", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11130061/"] }
+
+- id: sys-toumai
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "Toumai Laparoscopic Surgical Robot"
+  company: co-microport-medbot
+  usedIn: [area-urology, area-general-surgery, area-gynecology, area-thoracic-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "China NMPA market approval granted January 2022 for urology indications (following completion of a multicenter registration clinical trial enrolled through January 2021); NMPA approval expanded September 2023 to urology, general surgery, thoracic surgery, and gynecology. Not FDA-cleared or CE-marked as of mid-2026."
+  mechanism: "Four-arm multiport laparoscopic robotic surgical system providing 3D visualization and wristed micro-instrument dexterity; underpins a tele-robotic surgery capability that MicroPort has marketed as the world's first commercially authorized tele-operated surgical robotic system."
+  description: "The first laparoscopic surgical robot developed in China to receive NMPA market approval and the first domestically developed four-arm laparoscopic surgical robot commercialized in China; comparative studies versus da Vinci in radical prostatectomy and partial nephrectomy have reported comparable perioperative outcomes."
+  links:
+    - label: "Toumai Laparoscopic Surgical Robot (MicroPort MedBot)"
+      url: "https://www.medbotsurgical.com/en/solution"
+  timeline: { date: "2022-01-01", event: "China NMPA market approval for urology indications", dateBasis: other-regulatory-approval, precision: month, source: "https://microport.com/news/microport-toumai-surgical-robot-receives-nmpa-approval-becoming-the-first-commercialized-four-arm-laparoscopic-surgical-robot-developed-in-china" }
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://microport.com/news/microport-toumai-surgical-robot-receives-nmpa-approval-becoming-the-first-commercialized-four-arm-laparoscopic-surgical-robot-developed-in-china", "https://microport.com/news/microport-medbot-s-toumai-sp-laparoscopic-surgical-robot-receives-nmpa-market-approval-in-china", "https://www.medbotsurgical.com/en/news/23.html"] }
+
+- id: sys-toumai-sp
+  type: platform
+  platformType: system
+  subtype: "Single-port robotic system"
+  name: "Toumai SP Laparoscopic Surgical Robot"
+  company: co-microport-medbot
+  usedIn: [area-urology, area-general-surgery, area-gynecology]
+  regulatoryStatus: approved
+  regulatoryDetail: "China NMPA market approval granted for the single-port Toumai SP configuration. Not FDA-cleared or CE-marked as of mid-2026."
+  mechanism: "Single-port robotic platform enabling a 2.5cm umbilical incision through which three snake-shaped robotic instruments and a snake-shaped endoscope are inserted, providing multi-instrument dexterity through one access point."
+  description: "The single-port variant of MicroPort MedBot's Toumai family, offering a highly integrated single-incision design as an alternative to the multiport Toumai system for applicable urologic, general-surgery, and gynecologic procedures."
+  links:
+    - label: "Toumai SP (MicroPort MedBot)"
+      url: "https://microport.com/news/microport-medbot-s-toumai-sp-laparoscopic-surgical-robot-receives-nmpa-market-approval-in-china"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://microport.com/news/microport-medbot-s-toumai-sp-laparoscopic-surgical-robot-receives-nmpa-market-approval-in-china", "https://www.medbotsurgical.com/en/news/256.html"] }
+
+# ============================ EMERGING GLOBAL PLAYERS (added in past-month refresh) ==
+- id: sys-ssi-mantra
+  type: platform
+  platformType: system
+  subtype: "Multiport robotic system"
+  name: "SSi Mantra"
+  company: co-ss-innovations
+  usedIn: [area-general-surgery, area-colorectal-surgery, area-urology, area-gynecology, area-cardiac-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "CDSCO (India) certified for standard robotic-assisted surgery and, as of December 10, 2024, specifically certified for telesurgery/teleproctoring — the only robotic system with a regulatory approval covering telesurgery. Commercially deployed across ~138 systems in 8 countries as of late 2025. A US FDA 510(k) premarket notification covering general, urologic, colorectal, gynecologic, and cardiac indications was submitted December 5, 2025 and remains pending; not yet FDA-cleared."
+  mechanism: "Multiport robotic-assisted surgery system using more than 40 types of proprietary SSi Mudra wristed endo-surgical instruments; architected to support both local and long-distance telesurgery/teleproctoring over standard network connections."
+  description: "India's first indigenously developed multi-specialty surgical robot; notable for a strong cardiac-surgery program (including internal mammary artery harvesting) and for pioneering long-distance robotic cardiac telesurgery, including an intercontinental telesurgery demonstration. Named Outstanding Company at the 2026 Surgical Robotics Industry Awards (June 2026)."
+  links:
+    - label: "SSi Mantra product page"
+      url: "https://ssinnovations.com/ssi-mantra/"
+  timeline:
+    date: "2024-12-10"
+    precision: day
+    dateBasis: other-regulatory-approval
+    event: "CDSCO (India) regulatory approval for telesurgery and teleproctoring capabilities of the SSi Mantra"
+    source: "https://www.globenewswire.com/news-release/2024/12/10/2994648/0/en/India-s-First-CDSCO-Certified-Robotic-System-for-Telesurgery-SSi-Mantra-Leads-the-Way.html"
+    notes: "This date covers the telesurgery/teleproctoring certification specifically; the base system's original CDSCO clearance for standard (non-tele) robotic surgery predates this and was not independently verified."
+  pulse: 8
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.globenewswire.com/news-release/2024/12/10/2994648/0/en/India-s-First-CDSCO-Certified-Robotic-System-for-Telesurgery-SSi-Mantra-Leads-the-Way.html", "https://www.medtechdive.com/news/SS-Innovations-SSi-Mantra-robotFDA-510k-filing/807322/", "https://www.therobotreport.com/ss-innovations-reaches-4000-robotic-surgeries-with-ssi-mantra-robotic-system/"] }
+
+- id: sys-dynamis
+  type: platform
+  platformType: system
+  subtype: "Multi-arm robotic navigation system"
+  name: "Dynamis Robotic Surgical System"
+  company: co-lem-surgical
+  usedIn: [area-spine-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA 510(k) cleared; received a second, expanded 510(k) clearance on June 23, 2026 adding simultaneous bilateral workflow, continuous independent multi-vertebra tracking, and intraoperative quantification of spinal realignment. In routine clinical use for spinal procedures at Southern Hills Hospital (Las Vegas)."
+  mechanism: "Three-arm 'surgical humanoid' architecture: two computer-controlled robotic arms perform coordinated bimanual instrument guidance and positioning while a third arm holds and controls a dynamic navigation camera, targeting sub-millimeter accuracy; future generations are being co-developed with NVIDIA's Jetson Thor physical-AI computing platform."
+  description: "Marketed as the world's first 'surgical humanoid,' the Dynamis system targets thoracic, lumbar, and sacral spine procedures with a multi-arm architecture that mimics bimanual human surgical workflows, distinguishing it from single-arm robotic navigation platforms like ExcelsiusGPS or Cirq."
+  links:
+    - label: "LEM Surgical Dynamis product page"
+      url: "https://lemsurgical.com/"
+  timeline:
+    date: "2026-06-23"
+    precision: day
+    dateBasis: fda-clearance
+    event: "Second FDA 510(k) clearance for the Dynamis Robotic Surgical System, adding bilateral workflow and multi-vertebra tracking capabilities"
+    source: "https://www.biospace.com/press-releases/lem-surgical-announces-second-fda-510k-clearance-for-next-generation-humanoid-robotic-surgical-system"
+    notes: "Date of the first (base) 510(k) clearance not independently verified in this research pass; this timeline entry marks the second, expanded clearance."
+  pulse: 9
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.biospace.com/press-releases/lem-surgical-announces-second-fda-510k-clearance-for-next-generation-humanoid-robotic-surgical-system", "https://www.surgicalroboticstechnology.com/news/lem-surgical-announces-second-fda-clearance-for-dynamis-robotic-surgical-system/", "https://ggba.swiss/en/bern-based-lem-surgical-secures-second-fda-clearance-for-its-dynamis-surgical-robot/"] }
+
+- id: sys-misso
+  type: platform
+  platformType: system
+  subtype: "Robotic-arm assisted orthopedic system"
+  name: "MISSO Robotic System"
+  company: co-meril-life-sciences
+  usedIn: [area-orthopedic-joint]
+  regulatoryStatus: approved
+  regulatoryDetail: "Launched by Meril in India (CDSCO-cleared market); regulatory status outside India not independently verified in this research pass. Not confirmed as FDA-cleared or CE-marked as of mid-2026."
+  mechanism: "Fully active (autonomous), CT-based six-axis robotic arm with optical tracking that performs automated bone milling for total knee arthroplasty to sub-millimeter accuracy (≤ 0.5mm), including tibial cuts and fully finished femoral cuts without cutting guides; includes an 'Always On' capability to continue operation through a power interruption."
+  description: "An Indian-developed active robotic system for knee replacement surgery, positioned to extend robotic-assisted joint replacement access in price- and infrastructure-sensitive markets; deployed as part of Vietnam's Vinmec Healthcare System multi-platform robotic surgery rollout (June 2026)."
+  links:
+    - label: "MISSO Robotic System product page"
+      url: "https://www.merillife.com/our-products/orthopedics/misso-robotic-system"
+  timeline:
+    date: "2024-06-15"
+    precision: day
+    dateBasis: availability-announcement
+    event: "Commercial launch of the MISSO Robotic System by Meril"
+    source: "https://www.massdevice.com/meril-unveils-misso-orthopedic-surgical-robot/"
+  pulse: 5
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://www.massdevice.com/meril-unveils-misso-orthopedic-surgical-robot/", "https://www.merillife.com/our-products/orthopedics/misso-robotic-system", "https://www.technology.org/2026/07/02/vietnam-didnt-wait-its-turn-the-rise-of-integrated-robotic-surgery-ecosystems/"] }
+
+- id: instr-progrip-advanced-mesh
+  type: platform
+  platformType: instrument
+  subtype: "Hernia repair mesh/instrument system"
+  name: "ProGrip Advanced Mesh"
+  company: co-medtronic
+  usedIn: [area-general-surgery]
+  regulatoryStatus: approved
+  regulatoryDetail: "FDA cleared June 2026 for use in robotic-assisted ventral hernia repair, extending Medtronic's existing ProGrip self-fixating mesh line into robotic delivery alongside the Hugo RAS system's general-surgery expansion."
+  mechanism: "Self-fixating surgical mesh with resorbable microgrips that adheres to tissue without staples or sutures, positioned robotically during ventral hernia repair procedures."
+  description: "A hernia-repair mesh instrument, part of Medtronic's June 2026 push (alongside 510(k) filings for Hugo RAS general-surgery indications) to build out a complete robotic-assisted hernia repair workflow."
+  timeline:
+    date: "2026-06-01"
+    precision: month
+    dateBasis: fda-clearance
+    event: "FDA clearance of ProGrip Advanced mesh for use in robotic-assisted ventral hernia repair"
+    source: "https://news.medtronic.com/2026-06-03-Medtronic-submits-510-k-filings-to-expand-Hugo-TM-robotic-assisted-surgery-system-into-general-and-gynecologic-specialties-in-the-United-States"
+  pulse: 6
+  curation: { status: draft, lastUpdated: "2026-07-02", sources: ["https://news.medtronic.com/2026-06-03-Medtronic-submits-510-k-filings-to-expand-Hugo-TM-robotic-assisted-surgery-system-into-general-and-gynecologic-specialties-in-the-United-States"], notes: "Minor/adjacent instrument product bundled into the same June 2026 Medtronic announcement as the Hugo RAS general-surgery 510(k) filings; verify exact clearance date." }

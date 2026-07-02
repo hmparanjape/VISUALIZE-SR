@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "company.schema.json",
+  "title": "Company",
+  "description": "An organization that develops or markets a surgical robotics platform, instrument, or digital system.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "name", "curation"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^co-[a-z0-9-]+$",
+      "description": "Stable kebab-case id prefixed with 'co-'."
+    },
+    "type": { "const": "company" },
+    "name": { "type": "string", "minLength": 1 },
+    "ticker": { "type": "string", "description": "Stock ticker if public, e.g. 'ISRG'." },
+    "hq": { "type": "string", "description": "Headquarters location." },
+    "website": { "type": "string", "format": "uri" },
+    "description": { "type": "string" },
+    "pulse": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Newsworthiness / attention score, 0-10 (10 = most recent coverage). Maintained by the update routine; drives label font size in the graph. Omit if unscored."
+    },
+    "curation": { "$ref": "#/definitions/curation" }
+  },
+  "definitions": {
+    "curation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "lastUpdated"],
+      "properties": {
+        "status": { "enum": ["draft", "curated"] },
+        "lastUpdated": { "type": "string", "format": "date" },
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}
