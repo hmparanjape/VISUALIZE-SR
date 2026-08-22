@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-07-02T18:16:31.089Z",
-    "lastUpdated": "2026-07-02",
+    "generatedAt": "2026-08-22T21:54:11.711Z",
+    "lastUpdated": "2026-08-22",
     "counts": {
       "applicationArea": 13,
       "system": 41,
@@ -905,7 +905,7 @@
           "category": "Robotic bronchoscopy platform",
           "isDraft": true,
           "degree": 4,
-          "pulse": 7,
+          "pulse": 9,
           "timelineDate": "2018-03-26",
           "entity": {
             "id": "sys-monarch",
@@ -919,7 +919,7 @@
               "area-urology"
             ],
             "regulatoryStatus": "approved",
-            "regulatoryDetail": "FDA 510(k) cleared March 2018 for diagnostic and therapeutic bronchoscopic procedures (originally under Auris Health, acquired by J&J in 2019); expanded 510(k) clearance for endourological (urology) procedures in May 2022, making it the first multispecialty flexible robotic platform for both bronchoscopy and urology. A further 510(k) clearance for the MONARCH QUEST navigation software (AI-powered algorithms with live cone-beam CT integration via GE HealthCare's OEC 3D system) followed in 2024-2025.",
+            "regulatoryDetail": "FDA 510(k) cleared March 2018 for diagnostic and therapeutic bronchoscopic procedures (originally under Auris Health, acquired by J&J in 2019); expanded 510(k) clearance for endourological (urology) procedures in May 2022, making it the first multispecialty flexible robotic platform for both bronchoscopy and urology. A further 510(k) clearance for the MONARCH QUEST navigation software (AI-powered algorithms with live cone-beam CT integration via GE HealthCare's OEC 3D system) followed in 2024-2025. In August 2026, FDA 510(k) clearance for MONARCH QUEST 3 added AI-powered nodule segmentation, navigation and registration improvements, a 3D orientation overlay, and broader cone-beam CT compatibility for bronchoscopy.",
             "mechanism": "Thin, flexible robotically-steered endoscope with electromagnetic navigation and integrated vision, providing minimally invasive access through the airway (bronchoscopy) or urinary tract (endourology) to reach peripheral targets such as lung nodules for biopsy.",
             "description": "Originally developed by Auris Health and acquired by Johnson & Johnson in 2019; the first robotic platform to combine flexible robotic bronchoscopy and urologic endoscopy on a shared technology base.",
             "links": [
@@ -935,14 +935,15 @@
               "event": "FDA 510(k) clearance of the Monarch Platform for diagnostic and therapeutic bronchoscopic procedures (under Auris Health, pre-J&J acquisition)",
               "source": "https://www.itnonline.com/content/auris-health-unveils-fda-cleared-monarch-platform-robotic-bronchoscopy"
             },
-            "pulse": 7,
+            "pulse": 9,
             "curation": {
               "status": "draft",
-              "lastUpdated": "2026-07-02",
+              "lastUpdated": "2026-08-22",
               "sources": [
                 "https://www.jnjmedtech.com/en-US/products/robotics/monarch-platform/bronchoscopy/",
                 "https://www.massdevice.com/fda-clears-jjs-ethicons-monarch-surgical-robot-for-urology-procedures/",
-                "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-johnson-medtech-announces-clearance-of-monarchtm-quest-for-enhanced-robotic-assisted-bronchoscopy/"
+                "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-johnson-medtech-announces-clearance-of-monarchtm-quest-for-enhanced-robotic-assisted-bronchoscopy/",
+                "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-monarch-quest-3-advancing-the-latest-in-robotically-assisted-bronchoscopy"
               ]
             }
           }
@@ -956,8 +957,8 @@
           "category": "Multiport robotic system",
           "isDraft": true,
           "degree": 3,
-          "pulse": 9,
-          "timelineDate": "2025-04-01",
+          "pulse": 10,
+          "timelineDate": "2026-07-21",
           "entity": {
             "id": "sys-ottava",
             "type": "platform",
@@ -968,26 +969,27 @@
             "usedIn": [
               "area-general-surgery"
             ],
-            "regulatoryStatus": "investigational",
-            "regulatoryDetail": "Investigational; not yet commercially available. FDA approved an IDE in late 2024 enabling a US clinical study (FORTE, Roux-en-Y gastric bypass); first clinical cases completed April 2025. J&J MedTech filed a De Novo classification request with the FDA on January 7, 2026 covering multiple upper-abdomen general-surgery procedures (gastric bypass, gastric sleeve, small bowel resection, hiatal hernia repair). A second IDE, for inguinal hernia repair, was approved in late 2025.",
+            "regulatoryStatus": "approved",
+            "regulatoryDetail": "FDA approved an IDE in late 2024 enabling a US clinical study (FORTE, Roux-en-Y gastric bypass); first clinical cases completed April 2025. J&J MedTech filed a De Novo classification request with the FDA on January 7, 2026 covering multiple upper-abdomen general-surgery procedures. FDA granted De Novo marketing authorization on July 21, 2026 (DEN250068) for general-surgery procedures including Roux-en-Y gastric bypass, gastrectomy, cholecystectomy, splenectomy, gastric sleeve, small-bowel resection, appendectomy, lysis of adhesions, fundoplication, and hiatal hernia repair. J&J announced an initial commercial launch with select U.S. customers; a U.S. inguinal-hernia clinical study remains ongoing.",
             "mechanism": "Multi-arm, multiport soft-tissue surgical robot with a surgeon console, designed as a multi-specialty platform combining J&J's Ethicon instrumentation and Verb Surgical/Auris-derived digital and robotics technology stack.",
             "description": "J&J MedTech's general (soft-tissue) surgery robotic system, developed over more than a decade combining technology from the Verb Surgical joint venture (with Google Verily) and surgical robotics/navigation expertise from the 2019 Auris Health acquisition; publicly named OTTAVA in 2020.",
             "timeline": {
-              "date": "2025-04-01",
-              "precision": "month",
-              "dateBasis": "trial-start",
-              "event": "First clinical cases (Roux-en-Y gastric bypass) completed in the FORTE IDE clinical study at Memorial Hermann-Texas Medical Center",
-              "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-completion-of-first-cases-with-ottava-robotic-surgical-system",
-              "notes": "IDE approval occurred in late 2024 (~1 month after October 2024 submission); the first actual surgical cases under that IDE were announced April 14, 2025, which is used here as the trial-start proxy since a precise first-enrollment date was not separately verified."
+              "date": "2026-07-21",
+              "precision": "day",
+              "dateBasis": "fda-approval",
+              "event": "FDA De Novo marketing authorization of the OTTAVA Robotic Surgical System",
+              "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250068"
             },
-            "pulse": 9,
+            "pulse": 10,
             "curation": {
               "status": "draft",
-              "lastUpdated": "2026-07-02",
+              "lastUpdated": "2026-08-22",
               "sources": [
                 "https://www.jnj.com/media-center/press-releases/johnson-johnson-medtech-announces-completion-of-first-cases-with-ottava-robotic-surgical-system",
                 "https://www.medtechdive.com/news/JJ-submits-FDA-de-novo-Ottava-robot-general-surgery/808976/",
-                "https://www.mddionline.com/robotics/j-j-files-de-novo-submission-of-ottava-surgical-robot"
+                "https://www.mddionline.com/robotics/j-j-files-de-novo-submission-of-ottava-surgical-robot",
+                "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250068",
+                "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system"
               ]
             }
           }
@@ -2342,7 +2344,7 @@
               "area-urology"
             ],
             "regulatoryStatus": "approved",
-            "regulatoryDetail": "CE-marked in Europe since December 2020; FDA De Novo clearance for inguinal hernia repair Q4 2024 (first US clearance); subsequent FDA 510(k) clearances for cholecystectomy (2025), hysterectomy, and further gynecologic indications (sacrocolpopexy, sacrocervicopexy, sacrohysteropexy, endometriosis resection) through 2025-2026.",
+            "regulatoryDetail": "CE-marked in Europe since December 2020; FDA De Novo clearance for inguinal hernia repair Q4 2024 (first US clearance); subsequent FDA 510(k) clearances for cholecystectomy (2025), hysterectomy, and further gynecologic indications (sacrocolpopexy, sacrocervicopexy, sacrohysteropexy, endometriosis resection) through 2025-2026. FDA 510(k) clearance for ventral hernia repair followed in August 2026, completing the company's U.S. indication portfolio for the four highest-volume ambulatory soft-tissue procedures.",
             "mechanism": "Hybrid laparoscopic-robotic system with fully wristed, single-use robotic instruments and a small mobile footprint that integrates into existing operating rooms without structural modification, distinguishing it from fixed-cart multiport systems.",
             "description": "Swiss-developed compact soft-tissue surgical robot used in more than 2,000 procedures across 30-plus procedure types spanning general, gynecological, colorectal, and urological surgery; notable for its small footprint and rapid post-2024 US indication expansion.",
             "links": [
@@ -2361,11 +2363,12 @@
             "pulse": 8,
             "curation": {
               "status": "draft",
-              "lastUpdated": "2026-07-02",
+              "lastUpdated": "2026-08-22",
               "sources": [
                 "https://www.therobotreport.com/distalmotion-dexter-surgical-robot-receives-european-ce-mark/",
                 "https://www.distalmotion.com/news/distalmotion_secures_third_fda_clearance_for_dexter_with_hysterectomy",
-                "https://www.massdevice.com/distalmotion-fda-nod-gallbladder-removal-surgical-robot/"
+                "https://www.massdevice.com/distalmotion-fda-nod-gallbladder-removal-surgical-robot/",
+                "https://www.distalmotion.com/en-US/news/dexter_510k_clearance_for_ventral_hernia_repair"
               ]
             }
           }
@@ -2379,7 +2382,7 @@
           "category": "Single-port robotic system",
           "isDraft": true,
           "degree": 3,
-          "pulse": 6,
+          "pulse": 8,
           "entity": {
             "id": "sys-anovo",
             "type": "platform",
@@ -2392,22 +2395,23 @@
               "area-general-surgery"
             ],
             "regulatoryStatus": "approved",
-            "regulatoryDetail": "FDA De Novo marketing authorization for single-site, natural-orifice laparoscopic-assisted transvaginal benign surgical procedures including benign hysterectomy; FDA 510(k) clearance October 15, 2024 for single-site abdominal-access ventral hernia repair; second-generation Anovo platform (haptic feedback, dual-mode articulation) FDA 510(k) cleared November 11, 2024.",
+            "regulatoryDetail": "FDA De Novo marketing authorization for single-site, natural-orifice laparoscopic-assisted transvaginal benign surgical procedures including benign hysterectomy; FDA 510(k) clearance October 15, 2024 for single-site abdominal-access ventral hernia repair; second-generation Anovo platform (haptic feedback, dual-mode articulation) FDA 510(k) cleared November 11, 2024. FDA 510(k) clearance for a multiport configuration followed in July 2026, enabling the same system to support natural-orifice, single-site, and multiport approaches for its indicated procedures.",
             "mechanism": "Single-port robotic system with miniature, humanoid-shaped articulating arms deployed through a single small incision or natural orifice, offering wristed dexterity in a compact multi-arm single-access design; second generation adds haptic feedback and dual-mode (retroflexion/anteflexion) articulation.",
-            "description": "Formerly branded around the 'Sina' system during early development at Memic Innovative Surgery (now Momentis Surgical); a single-port platform initially focused on transvaginal benign gynecologic surgery and since expanded into general-surgery hernia repair.",
+            "description": "Formerly branded around the 'Sina' system during early development at Memic Innovative Surgery (now Momentis Surgical); initially focused on transvaginal benign gynecologic surgery and since expanded into general-surgery hernia repair. The current Anovo system supports natural-orifice, single-site, and multiport access configurations.",
             "links": [
               {
                 "label": "Anovo Surgical System (Momentis Surgical)",
                 "url": "https://www.momentissurgical.com/anovo-surgical-system/"
               }
             ],
-            "pulse": 6,
+            "pulse": 8,
             "curation": {
               "status": "draft",
-              "lastUpdated": "2026-07-02",
+              "lastUpdated": "2026-08-22",
               "sources": [
                 "https://www.prnewswire.com/news-releases/momentis-surgical-expands-to-general-surgery-market-with-fda-510k-clearance-for-its-anovo-robotic-system-302276217.html",
-                "https://www.prnewswire.com/news-releases/momentis-surgical-receives-fda-510k-clearance-for-second-generation-anovo-robotic-platform-introducing-haptic-feedback-and-dual-mode-articulation-302301074.html"
+                "https://www.prnewswire.com/news-releases/momentis-surgical-receives-fda-510k-clearance-for-second-generation-anovo-robotic-platform-introducing-haptic-feedback-and-dual-mode-articulation-302301074.html",
+                "https://www.massdevice.com/fda-clears-momentis-multi-port-robot/"
               ]
             }
           }
